@@ -20,7 +20,15 @@
 
 **In one sentence:** on PDFs that contain text, TransLegos matches the highest score in the official table; on scans and page pictures, Quality mode comes close to the best reading models, and Fast mode trades some accuracy for speed.
 
-TransLegos reads scans in two ways. *Fast* works without a large reading model and took about 0.2 seconds a page. *Quality* uses a reading model built into the app and took about 2.4 seconds a page (several pages at once on an M5 Max). Pages that contain text need neither: they took 0.13 seconds each. Reading a PDF calls no cloud service.
+**How PDFs are read, and how fast**
+
+| Kind of PDF | How it is read | Time per page |
+|---|---|---:|
+| Regular PDF (its text can be selected) | The text inside the PDF is read directly | **0.13 s** |
+| Scanned PDF, *Fast* mode | Text recognition on the page picture | **about 0.2 s** |
+| Scanned PDF, *Quality* mode | A reading model built into the app reads the page picture | **about 2.4 s** |
+
+Average times on an M5 Max; for scans, several pages were read at once. Regular PDFs include pages with tables, pictures and formulas. Reading a PDF calls no cloud service.
 
 The scores of the other parsers are the published ones; we did not run those parsers. See [How to read the comparison](#how-to-read-the-comparison).
 
