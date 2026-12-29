@@ -22,7 +22,7 @@
 
 **How PDFs are read, and how fast**
 
-| Kind of PDF | How it is read | Time per page |
+| Kind of PDF | How it is read | Time per page (average) |
 |---|---|---:|
 | Regular PDF (its text can be selected) | The text inside the PDF is read directly | **0.13 s** |
 | Scanned PDF, *Fast* mode | Text recognition on the page picture | **about 0.2 s** |
