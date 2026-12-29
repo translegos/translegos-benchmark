@@ -105,7 +105,7 @@ Files: [results](pdfluent-layout/results.csv), [log](pdfluent-layout/scoring.log
 - On 27 December 2026 with a development build of TransLegos 1.3.1 (parser version 108; OmniDocBench with 107) on a Mac with an M5 Max chip. I ran all the tests myself.
 - olmOCR-bench, opendataloader-bench and OmniDocBench were graded with the published graders, unchanged (olmocr 0.4.0, opendataloader-bench `7af1d8f`, OmniDocBench `66489b1`). The PDFluent data has no official grader, so its scores come from my own comparison.
 - The olmOCR-bench average leaves out the *Base* category, which the official average includes. The arXiv formulas were run once, in Fast mode, and count for both modes.
-- I used the results of these benchmarks to improve the app.
+- I analysed the errors in these results and used them to fix general parser bugs.
 - The logs name every question, document or page. In the olmOCR-bench logs, reasons longer than 200 characters are cut.
 
 ## Test data

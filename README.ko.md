@@ -105,7 +105,7 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 - 2026년 12월 27일, TransLegos 1.3.1 개발 중 빌드(파서 버전 108, OmniDocBench는 107)를 M5 Max 맥에서 쟀습니다. 모두 직접 쟀습니다.
 - olmOCR-bench, opendataloader-bench, OmniDocBench는 공개된 채점기를 고치지 않고 썼습니다(olmocr 0.4.0, opendataloader-bench `7af1d8f`, OmniDocBench `66489b1`). PDFluent 자료에는 공식 채점기가 없어 직접 만든 비교 방법으로 채점했습니다.
 - olmOCR-bench 평균에는 공식 평균에 들어가는 *Base* 분야가 빠져 있습니다. arXiv 수식은 빠른 모드로 한 번 재서 두 모드에 함께 썼습니다.
-- 벤치마크 시험 결과를 앱을 개선하는 데 사용했습니다.
+- 시험 결과의 오류를 분석해 일반적인 파서 버그를 고치는 데 사용했습니다.
 - 로그에는 문항, 문서 또는 쪽마다 결과가 있습니다. olmOCR-bench 로그에서 200자가 넘는 이유는 잘랐습니다.
 
 ## 시험 자료
