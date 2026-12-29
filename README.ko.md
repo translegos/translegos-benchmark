@@ -2,9 +2,9 @@
 
 [English](README.md)
 
-[TransLegos](https://www.translegos.com/)는 맥에서 문서와 책을 번역하는 앱으로, 1인 개발자가 만들고 있습니다. 번역문을 제자리에 넣으려면 먼저 PDF를 사람처럼 읽어야 합니다. 문단은 순서대로, 표는 칸 단위로, 수식은 수식으로 읽어야 합니다. 이 페이지는 TransLegos의 PDF 파서가 그 일을 얼마나 잘하는지 공개 벤치마크 네 가지로 보여 줍니다. 벤치마크마다 무엇을 시험하는지, 우리 수준이 어디인지, 결과와 채점 로그를 함께 실었습니다.
+[TransLegos](https://www.translegos.com/)는 맥에서 문서와 책을 번역하는 앱으로, 1인 개발자가 만들고 있습니다. 번역문을 제자리에 넣으려면 먼저 PDF를 사람처럼 읽어야 합니다. 문단은 순서대로, 표는 칸 단위로, 수식은 수식으로 읽어야 합니다. 이 페이지는 TransLegos의 PDF 파서가 그 일을 얼마나 잘하는지 공개 벤치마크 네 가지로 보여 줍니다. 벤치마크마다 무엇을 시험하는지, TransLegos의 수준이 어디인지, 결과와 채점 로그를 함께 실었습니다.
 
-## 한눈에 보는 우리 수준
+## 한눈에 보는 TransLegos의 수준
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/overview-ko-dark.svg">
@@ -30,7 +30,7 @@
 
 M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니다. 보통 PDF에는 표, 그림, 수식이 있는 쪽도 들어 있습니다. PDF를 읽을 때 클라우드 서비스를 쓰지 않습니다.
 
-다른 파서의 점수는 공개된 값이며, 우리가 직접 돌려 잰 것이 아닙니다. [비교를 읽는 방법](#비교를-읽는-방법)을 참고해 주세요.
+다른 파서의 점수는 공개된 값이며, 제가 직접 돌려 잰 것이 아닙니다. [비교를 읽는 방법](#비교를-읽는-방법)을 참고해 주세요.
 
 ## opendataloader-bench: 일상에서 보는 PDF
 
@@ -38,7 +38,7 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 
 **무엇을 알 수 있나.** 사람들이 매일 여는 PDF를 얼마나 잘 읽는지 보여 줍니다. 스캔을 읽는 실력은 거의 알 수 없습니다.
 
-**우리 수준.** 0.907로 공식 표의 최고점과 같습니다. 제목 점수는 표에 있는 파서보다 높고, 읽는 순서와 표는 최고점 바로 아래입니다.
+**TransLegos의 수준.** 0.907로 공식 표의 최고점과 같습니다. 제목 점수는 표에 있는 파서보다 높고, 읽는 순서와 표는 최고점 바로 아래입니다.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/opendataloader-bench-ko-dark.svg">
@@ -53,7 +53,7 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 
 **무엇을 알 수 있나.** 수식, 오래된 스캔, 아주 작은 글씨, 빽빽한 표처럼 가장 어려운 쪽을 얼마나 견디는지 보여 줍니다. 지금은 80% 안팎이 최상위 점수입니다.
 
-**우리 수준.** 품질 모드는 11개 중 4위로 1위와 1점 차이이고, 빠른 모드는 6위입니다. 논문 수식(83.8%)과 작은 글씨(품질 모드 92.8%)에 강합니다. 글자가 흐리거나 손으로 쓴 오래된 스캔은 빠른 모드의 약점입니다(26.2%). 품질 모드는 48.5%이고 가장 높은 파서가 50.4%입니다.
+**TransLegos의 수준.** 품질 모드는 11개 중 4위로 1위와 1점 차이이고, 빠른 모드는 6위입니다. 논문 수식(83.8%)과 작은 글씨(품질 모드 92.8%)에 강합니다. 글자가 흐리거나 손으로 쓴 오래된 스캔은 빠른 모드의 약점입니다(26.2%). 품질 모드는 48.5%이고 가장 높은 파서가 50.4%입니다.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/olmocr-bench-ko-dark.svg">
@@ -68,7 +68,7 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 
 **무엇을 알 수 있나.** 그림만 보고 읽는 실력입니다. PDF 안의 글자를 쓸 수 없어서 큰 시각 언어 모델이 상위권을 차지합니다.
 
-**우리 수준.** 품질 모드는 96.6으로 47개 중 10위이고 1위와 0.9점 차이입니다. 빠른 모드는 91.8로 28위이며, 표에 있는 파이프라인 방식 도구 두 개(MinerU-Pipeline 86.5, Marker 78.4)보다 높습니다. 빠른 모드는 표에서 점수를 가장 많이 잃습니다.
+**TransLegos의 수준.** 품질 모드는 96.6으로 47개 중 10위이고 1위와 0.9점 차이입니다. 빠른 모드는 91.8로 28위이며, 표에 있는 파이프라인 방식 도구 두 개(MinerU-Pipeline 86.5, Marker 78.4)보다 높습니다. 빠른 모드는 표에서 점수를 가장 많이 잃습니다.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/omnidocbench-ko-dark.svg">
@@ -83,7 +83,7 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 
 **무엇을 알 수 있나.** 문단이 잘리거나 섞이지 않고 순서대로 나오는지 보여 줍니다. 번역 앱에는 이것이 가장 중요합니다. 문단이 둘로 잘리면 깨진 문장 두 개로 번역되기 때문입니다.
 
-**우리 수준.** 블록의 91.7%를 정확히 읽고, 읽는 순서는 1점 만점에 0.993입니다. 1,614쪽 가운데 94.6%는 순서가 정답과 똑같고, 2단 문서도 0.990입니다. 다른 파서의 공개된 점수를 찾지 못했고 공식 채점기도 없어서, 비교 없이 우리 수준만 보여 줍니다.
+**TransLegos의 수준.** 블록의 91.7%를 정확히 읽고, 읽는 순서는 1점 만점에 0.993입니다. 1,614쪽 가운데 94.6%는 순서가 정답과 똑같고, 2단 문서도 0.990입니다. 다른 파서의 공개된 점수를 찾지 못했고 공식 채점기도 없어서, 비교 없이 TransLegos의 점수만 보여 줍니다.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/pdfluent-layout-ko-dark.svg">
@@ -95,9 +95,9 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 ## 비교를 읽는 방법
 
 - 다른 파서의 점수는 [opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), [olmOCR-bench](https://github.com/allenai/olmocr/tree/main/olmocr/bench), [OmniDocBench](https://github.com/opendatalab/OmniDocBench)의 공식 표에서 가져왔습니다(2026년 12월 29일 기준).
-- 이 순위는 공식 순위가 아닙니다. TransLegos의 점수는 우리가 직접 쟀으며, 세 프로젝트가 확인하거나 표에 올린 값이 아닙니다.
+- 이 순위는 공식 순위가 아닙니다. TransLegos의 점수는 제가 직접 쟀으며, 세 프로젝트가 확인하거나 표에 올린 값이 아닙니다.
 - 공식 표에 없는 파서는 빠져 있습니다. 그중에는 opendataloader-bench에서 더 높은 점수를 스스로 밝힌 곳도 있습니다.
-- olmOCR-bench는 우리가 *Base* 분야를 재지 않아서, 모든 파서의 평균을 7개 분야로 다시 계산했습니다. 그래서 공식 표의 평균과 다릅니다.
+- olmOCR-bench는 *Base* 분야를 재지 않아서, 모든 파서의 평균을 7개 분야로 다시 계산했습니다. 그래서 공식 표의 평균과 다릅니다.
 - 다른 파서는 예전 버전이나 다른 컴퓨터에서 잰 값일 수 있습니다.
 
 ## 측정 방법
@@ -112,5 +112,5 @@ M5 Max에서 잰 평균이며, 스캔은 여러 쪽을 함께 읽은 값입니�
 
 - [allenai/olmOCR-bench](https://huggingface.co/datasets/allenai/olmOCR-bench), Allen Institute for AI, [ODC-BY 1.0](https://opendatacommons.org/licenses/by/1-0/). 로그에 문항 ID와 문항의 짧은 인용이 들어 있습니다.
 - [opendataloader-project/opendataloader-bench](https://github.com/opendataloader-project/opendataloader-bench), Apache-2.0.
-- [opendatalab/OmniDocBench](https://github.com/opendatalab/OmniDocBench): 채점기는 Apache-2.0이고, 데이터는 연구 목적으로만 쓸 수 있으며 상업적으로 쓸 수 없습니다. 데이터의 내용은 여기에 넣지 않았습니다. 로그에는 쪽 이름, 블록 번호와 우리 점수만 있습니다.
-- [PDFluent document layout ground truth](https://huggingface.co/datasets/PDFluent/pdf-document-layout-ground-truth): Innovation Trigger B.V., PDFluent ground-truth annotations (2026), https://pdfluent.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 로그에는 문서 이름, 블록의 역할과 번호, 우리 결과만 있습니다.
+- [opendatalab/OmniDocBench](https://github.com/opendatalab/OmniDocBench): 채점기는 Apache-2.0이고, 데이터는 연구 목적으로만 쓸 수 있으며 상업적으로 쓸 수 없습니다. 데이터의 내용은 여기에 넣지 않았습니다. 로그에는 쪽 이름, 블록 번호와 TransLegos의 점수만 있습니다.
+- [PDFluent document layout ground truth](https://huggingface.co/datasets/PDFluent/pdf-document-layout-ground-truth): Innovation Trigger B.V., PDFluent ground-truth annotations (2026), https://pdfluent.com, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). 로그에는 문서 이름, 블록의 역할과 번호, TransLegos의 결과만 있습니다.
