@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img"><title>opendataloader-bench: 종합 점수(0~1)</title><rect width="760" height="600" rx="8" fill="#ffffff"/>
+<text x="20.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">opendataloader-bench: 종합 점수(0~1)</text>
+<text x="198.0" y="65.0" font-size="13" fill="#191919" text-anchor="end">OpenDataLoader hybrid</text>
+<path d="M210 52h395.1a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-395.1z" fill="#b0b0b0"/>
+<text x="616.1" y="65.0" font-size="13" fill="#191919" text-anchor="start">0.907</text>
+<text x="198.0" y="89.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">TransLegos</text>
+<path d="M210 76h395.1a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-395.1z" fill="#257de0"/>
+<text x="616.1" y="89.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">0.907</text>
+<text x="198.0" y="113.0" font-size="13" fill="#191919" text-anchor="end">Nutrient</text>
+<path d="M210 100h385.4a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-385.4z" fill="#b0b0b0"/>
+<text x="606.4" y="113.0" font-size="13" fill="#191919" text-anchor="start">0.885</text>
+<text x="198.0" y="137.0" font-size="13" fill="#191919" text-anchor="end">Docling</text>
+<path d="M210 124h384.1a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-384.1z" fill="#b0b0b0"/>
+<text x="605.1" y="137.0" font-size="13" fill="#191919" text-anchor="start">0.882</text>
+<text x="198.0" y="161.0" font-size="13" fill="#191919" text-anchor="end">Marker</text>
+<path d="M210 148h374.8a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-374.8z" fill="#b0b0b0"/>
+<text x="595.8" y="161.0" font-size="13" fill="#191919" text-anchor="start">0.861</text>
+<text x="198.0" y="185.0" font-size="13" fill="#191919" text-anchor="end">Unstructured hi-res</text>
+<path d="M210 172h366.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-366.0z" fill="#b0b0b0"/>
+<text x="587.0" y="185.0" font-size="13" fill="#191919" text-anchor="start">0.841</text>
+<text x="198.0" y="209.0" font-size="13" fill="#191919" text-anchor="end">EdgeParse</text>
+<path d="M210 196h364.3a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-364.3z" fill="#b0b0b0"/>
+<text x="585.3" y="209.0" font-size="13" fill="#191919" text-anchor="start">0.837</text>
+<text x="198.0" y="233.0" font-size="13" fill="#191919" text-anchor="end">MinerU</text>
+<path d="M210 220h361.6a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-361.6z" fill="#b0b0b0"/>
+<text x="582.6" y="233.0" font-size="13" fill="#191919" text-anchor="start">0.831</text>
+<text x="198.0" y="257.0" font-size="13" fill="#191919" text-anchor="end">OpenDataLoader</text>
+<path d="M210 244h361.6a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-361.6z" fill="#b0b0b0"/>
+<text x="582.6" y="257.0" font-size="13" fill="#191919" text-anchor="start">0.831</text>
+<text x="198.0" y="281.0" font-size="13" fill="#191919" text-anchor="end">PyMuPDF4LLM</text>
+<path d="M210 268h318.1a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-318.1z" fill="#b0b0b0"/>
+<text x="539.1" y="281.0" font-size="13" fill="#191919" text-anchor="start">0.732</text>
+<text x="198.0" y="305.0" font-size="13" fill="#191919" text-anchor="end">Unstructured</text>
+<path d="M210 292h297.8a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-297.8z" fill="#b0b0b0"/>
+<text x="518.8" y="305.0" font-size="13" fill="#191919" text-anchor="start">0.686</text>
+<text x="198.0" y="329.0" font-size="13" fill="#191919" text-anchor="end">MarkItDown</text>
+<path d="M210 316h255.2a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-255.2z" fill="#b0b0b0"/>
+<text x="476.2" y="329.0" font-size="13" fill="#191919" text-anchor="start">0.589</text>
+<text x="198.0" y="353.0" font-size="13" fill="#191919" text-anchor="end">LiteParse</text>
+<path d="M210 340h249.4a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-249.4z" fill="#b0b0b0"/>
+<text x="470.4" y="353.0" font-size="13" fill="#191919" text-anchor="start">0.576</text>
+<text x="20.0" y="398.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">항목별</text>
+<circle cx="26.0" cy="420.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="40.0" y="424.0" font-size="13" fill="#666666" text-anchor="start">TransLegos</text>
+<circle cx="134.0" cy="420.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="148.0" y="424.0" font-size="13" fill="#666666" text-anchor="start">다른 파서</text>
+<text x="560.0" y="450.0" font-size="12" fill="#666666" text-anchor="end">TransLegos</text>
+<text x="576.0" y="450.0" font-size="12" fill="#666666" text-anchor="start">다른 파서 최고점</text>
+<line x1="150.0" y1="460" x2="150.0" y2="564" stroke="#e4e4e4"/>
+<text x="150.0" y="580.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="237.5" y1="460" x2="237.5" y2="564" stroke="#e4e4e4"/>
+<text x="237.5" y="580.0" font-size="12" fill="#666666" text-anchor="middle">0.25</text>
+<line x1="325.0" y1="460" x2="325.0" y2="564" stroke="#e4e4e4"/>
+<text x="325.0" y="580.0" font-size="12" fill="#666666" text-anchor="middle">0.5</text>
+<line x1="412.5" y1="460" x2="412.5" y2="564" stroke="#e4e4e4"/>
+<text x="412.5" y="580.0" font-size="12" fill="#666666" text-anchor="middle">0.75</text>
+<line x1="500.0" y1="460" x2="500.0" y2="564" stroke="#e4e4e4"/>
+<text x="500.0" y="580.0" font-size="12" fill="#666666" text-anchor="middle">1</text>
+<text x="136.0" y="482.5" font-size="13" fill="#191919" text-anchor="end">읽는 순서</text>
+<circle cx="476.9" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="473.8" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="464.3" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="461.5" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="466.4" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="462.9" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="465.7" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="449.9" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="459.8" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="458.7" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="445.4" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="453.1" cy="478.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="476.2" cy="478.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="560.0" y="482.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">0.932</text>
+<text x="576.0" y="482.5" font-size="12" fill="#666666" text-anchor="start">0.934 OpenDataLoader hybrid</text>
+<text x="136.0" y="516.5" font-size="13" fill="#191919" text-anchor="end">표</text>
+<circle cx="474.8" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="397.8" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="460.4" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="432.8" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="355.8" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="400.9" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="321.1" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="455.6" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="290.4" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="150.0" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="245.6" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="150.0" cy="512.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="470.6" cy="512.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="560.0" y="516.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">0.916</text>
+<text x="576.0" y="516.5" font-size="12" fill="#666666" text-anchor="start">0.928 OpenDataLoader hybrid</text>
+<text x="136.0" y="550.5" font-size="13" fill="#191919" text-anchor="end">제목</text>
+<circle cx="437.3" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="436.6" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="438.4" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="428.6" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="412.1" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="397.1" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="408.6" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="410.1" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="294.2" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="285.8" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="150.0" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="150.0" cy="546.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="444.3" cy="546.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="560.0" y="550.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">0.841</text>
+<text x="576.0" y="550.5" font-size="12" fill="#666666" text-anchor="start">0.824 Docling</text>
+</svg>

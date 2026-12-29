@@ -1,0 +1,17 @@
+mode,category,passed,questions,score_percent
+fast,table_tests,835,1022,81.7
+fast,old_scans_math,331,458,72.3
+fast,arxiv_math,2454,2927,83.8
+fast,old_scans,138,526,26.2
+fast,long_tiny_text,383,442,86.7
+fast,multi_column,712,884,80.5
+fast,headers_footers,700,760,92.1
+fast,average,,,74.8
+quality,table_tests,835,1022,81.7
+quality,old_scans_math,356,458,77.7
+quality,arxiv_math,2454,2927,83.8
+quality,old_scans,255,526,48.5
+quality,long_tiny_text,410,442,92.8
+quality,multi_column,726,884,82.1
+quality,headers_footers,698,760,91.8
+quality,average,,,79.8

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="688" viewBox="0 0 760 688" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img"><title>olmOCR-bench: 7개 분야 평균(통과한 문항 %)</title><rect width="760" height="688" rx="8" fill="#ffffff"/>
+<text x="20.0" y="34.0" font-size="16" fill="#191919" text-anchor="start" font-weight="600">olmOCR-bench: 7개 분야 평균(통과한 문항 %)</text>
+<text x="198.0" y="65.0" font-size="13" fill="#191919" text-anchor="end">Chandra OCR 0.1.0*</text>
+<path d="M210 52h351.3a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-351.3z" fill="#b0b0b0"/>
+<text x="572.3" y="65.0" font-size="13" fill="#191919" text-anchor="start">80.7</text>
+<text x="198.0" y="89.0" font-size="13" fill="#191919" text-anchor="end">Infinity-Parser 7B*</text>
+<path d="M210 76h348.3a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-348.3z" fill="#b0b0b0"/>
+<text x="569.3" y="89.0" font-size="13" fill="#191919" text-anchor="start">80.1</text>
+<text x="198.0" y="113.0" font-size="13" fill="#191919" text-anchor="end">olmOCR v0.4.0</text>
+<path d="M210 100h347.7a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-347.7z" fill="#b0b0b0"/>
+<text x="568.7" y="113.0" font-size="13" fill="#191919" text-anchor="start">79.9</text>
+<text x="198.0" y="137.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">TransLegos 품질 모드</text>
+<path d="M210 124h347.0a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-347.0z" fill="#257de0"/>
+<text x="568.0" y="137.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">79.8</text>
+<text x="198.0" y="161.0" font-size="13" fill="#191919" text-anchor="end">PaddleOCR-VL*</text>
+<path d="M210 148h336.2a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-336.2z" fill="#b0b0b0"/>
+<text x="557.2" y="161.0" font-size="13" fill="#191919" text-anchor="start">77.3</text>
+<text x="198.0" y="185.0" font-size="13" fill="#191919" text-anchor="end" font-weight="600">TransLegos 빠른 모드</text>
+<path d="M210 172h324.9a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-324.9z" fill="#257de0"/>
+<text x="545.9" y="185.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">74.8</text>
+<text x="198.0" y="209.0" font-size="13" fill="#191919" text-anchor="end">Marker 1.10.1</text>
+<path d="M210 196h316.1a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-316.1z" fill="#b0b0b0"/>
+<text x="537.1" y="209.0" font-size="13" fill="#191919" text-anchor="start">72.8</text>
+<text x="198.0" y="233.0" font-size="13" fill="#191919" text-anchor="end">MinerU 2.5.4*</text>
+<path d="M210 220h315.4a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-315.4z" fill="#b0b0b0"/>
+<text x="536.4" y="233.0" font-size="13" fill="#191919" text-anchor="start">72.6</text>
+<text x="198.0" y="257.0" font-size="13" fill="#191919" text-anchor="end">DeepSeek-OCR</text>
+<path d="M210 244h314.2a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-314.2z" fill="#b0b0b0"/>
+<text x="535.2" y="257.0" font-size="13" fill="#191919" text-anchor="start">72.3</text>
+<text x="198.0" y="281.0" font-size="13" fill="#191919" text-anchor="end">Mistral OCR API</text>
+<path d="M210 268h295.6a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-295.6z" fill="#b0b0b0"/>
+<text x="516.6" y="281.0" font-size="13" fill="#191919" text-anchor="start">68.1</text>
+<text x="198.0" y="305.0" font-size="13" fill="#191919" text-anchor="end">Nanonets-OCR2-3B</text>
+<path d="M210 292h282.8a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-282.8z" fill="#b0b0b0"/>
+<text x="503.8" y="305.0" font-size="13" fill="#191919" text-anchor="start">65.2</text>
+<text x="20.0" y="350.0" font-size="14" fill="#191919" text-anchor="start" font-weight="600">분야별</text>
+<circle cx="26.0" cy="372.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="40.0" y="376.0" font-size="13" fill="#666666" text-anchor="start">TransLegos 품질 모드</text>
+<circle cx="200.0" cy="372.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<text x="214.0" y="376.0" font-size="13" fill="#666666" text-anchor="start">TransLegos 빠른 모드</text>
+<circle cx="374.0" cy="372.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="388.0" y="376.0" font-size="13" fill="#666666" text-anchor="start">다른 파서</text>
+<text x="545.0" y="402.0" font-size="12" fill="#666666" text-anchor="end">품질</text>
+<text x="588.0" y="402.0" font-size="12" fill="#666666" text-anchor="end">빠름</text>
+<text x="604.0" y="402.0" font-size="12" fill="#666666" text-anchor="start">다른 파서 최고점</text>
+<line x1="150.0" y1="412" x2="150.0" y2="652" stroke="#e4e4e4"/>
+<text x="150.0" y="668.0" font-size="12" fill="#666666" text-anchor="middle">0</text>
+<line x1="237.5" y1="412" x2="237.5" y2="652" stroke="#e4e4e4"/>
+<text x="237.5" y="668.0" font-size="12" fill="#666666" text-anchor="middle">25</text>
+<line x1="325.0" y1="412" x2="325.0" y2="652" stroke="#e4e4e4"/>
+<text x="325.0" y="668.0" font-size="12" fill="#666666" text-anchor="middle">50</text>
+<line x1="412.5" y1="412" x2="412.5" y2="652" stroke="#e4e4e4"/>
+<text x="412.5" y="668.0" font-size="12" fill="#666666" text-anchor="middle">75</text>
+<line x1="500.0" y1="412" x2="500.0" y2="652" stroke="#e4e4e4"/>
+<text x="500.0" y="668.0" font-size="12" fill="#666666" text-anchor="middle">100</text>
+<text x="136.0" y="434.5" font-size="13" fill="#191919" text-anchor="end">수식(arXiv 논문)</text>
+<circle cx="420.2" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.3" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="418.1" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="420.2" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="413.9" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="449.9" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="445.4" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="437.7" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="440.5" cy="430.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.3" cy="430.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="443.3" cy="430.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="434.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">83.8</text>
+<text x="588.0" y="434.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">83.8</text>
+<text x="604.0" y="434.5" font-size="12" fill="#666666" text-anchor="start">85.7 PaddleOCR-VL</text>
+<text x="136.0" y="468.5" font-size="13" fill="#191919" text-anchor="end">수식(스캔)</text>
+<circle cx="386.2" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="383.8" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="341.1" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="407.6" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="311.4" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="398.5" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="443.3" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="431.1" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="438.1" cy="464.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="403.1" cy="464.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="421.9" cy="464.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="468.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">77.7</text>
+<text x="588.0" y="468.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">72.3</text>
+<text x="604.0" y="468.5" font-size="12" fill="#666666" text-anchor="start">83.8 Infinity-Parser 7B</text>
+<text x="136.0" y="502.5" font-size="13" fill="#191919" text-anchor="end">표</text>
+<circle cx="362.1" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="405.2" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="447.2" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="430.7" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="453.8" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="444.3" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="447.5" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="458.0" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="447.2" cy="498.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="435.9" cy="498.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="435.9" cy="498.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="502.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">81.7</text>
+<text x="588.0" y="502.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">81.7</text>
+<text x="604.0" y="502.5" font-size="12" fill="#666666" text-anchor="start">88.0 Chandra OCR 0.1.0</text>
+<text x="136.0" y="536.5" font-size="13" fill="#191919" text-anchor="end">오래된 스캔</text>
+<circle cx="252.6" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="267.2" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="268.0" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="266.5" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="293.1" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="282.3" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="317.6" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="326.4" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="316.9" cy="532.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="241.7" cy="532.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="319.8" cy="532.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="536.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">48.5</text>
+<text x="588.0" y="536.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">26.2</text>
+<text x="604.0" y="536.5" font-size="12" fill="#666666" text-anchor="start">50.4 Chandra OCR 0.1.0</text>
+<text x="136.0" y="570.5" font-size="13" fill="#191919" text-anchor="end">머리글·바닥글</text>
+<circle cx="477.6" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="453.1" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="488.1" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="486.4" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="262.4" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="489.5" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="460.4" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="467.8" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="486.4" cy="566.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="472.3" cy="566.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="471.3" cy="566.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="570.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">91.8</text>
+<text x="588.0" y="570.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">92.1</text>
+<text x="604.0" y="570.5" font-size="12" fill="#666666" text-anchor="start">97.0 PaddleOCR-VL</text>
+<text x="136.0" y="604.5" font-size="13" fill="#191919" text-anchor="end">2단 문서</text>
+<circle cx="399.6" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="430.0" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="423.7" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="382.4" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="436.7" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="429.7" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="444.7" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="434.2" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="442.9" cy="600.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="431.8" cy="600.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="437.3" cy="600.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="604.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">82.1</text>
+<text x="588.0" y="604.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">80.5</text>
+<text x="604.0" y="604.5" font-size="12" fill="#666666" text-anchor="start">84.2 Infinity-Parser 7B</text>
+<text x="136.0" y="638.5" font-size="13" fill="#191919" text-anchor="end">작은 글씨</text>
+<circle cx="419.8" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="449.9" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="442.2" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="427.9" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="475.5" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="449.9" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="452.4" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="473.1" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="436.7" cy="634.0" r="5" fill="#b0b0b0" stroke="#ffffff" stroke-width="1.5"/>
+<circle cx="453.4" cy="634.0" r="7" fill="#ffffff" stroke="#257de0" stroke-width="3"/>
+<circle cx="474.8" cy="634.0" r="7" fill="#257de0" stroke="#ffffff" stroke-width="1.5"/>
+<text x="545.0" y="638.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">92.8</text>
+<text x="588.0" y="638.5" font-size="13" fill="#191919" text-anchor="end" font-weight="600">86.7</text>
+<text x="604.0" y="638.5" font-size="12" fill="#666666" text-anchor="start">93.0 Nanonets-OCR2-3B</text>
+</svg>

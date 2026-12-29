@@ -1,0 +1,1620 @@
+PDFluent layout ground truth. Graded with TransLegos' own comparison, not an official grader.
+
+arxiv:2608.08004 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23665 p13 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p3 order=1.0000 exact=10 merged=0 split=2 garbled=0 missing=0 split:paragraph#4 split:paragraph#7
+arxiv:2608.12149 p9 order=0.9444 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134385 p12 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:heading#4
+arxiv:2608.16730 p19 order=1.0000 exact=3 merged=1 split=0 garbled=0 missing=0 merged:heading#4
+arxiv:2608.04358 p61 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8244454 p11 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.27843 p8 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p4 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20507 p5 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#6
+arxiv:2608.29086 p52 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16926 p6 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20446 p4 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p12 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20490 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825670 p9 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20857 p15 order=1.0000 exact=8 merged=0 split=1 garbled=1 missing=0 garbled:paragraph#0 split:paragraph#10
+arxiv:2608.30807 p13 order=1.0000 exact=11 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#10
+arxiv:2608.14866 p22 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20977 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12182 p26 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p4 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11936 p19 order=1.0000 exact=7 merged=1 split=1 garbled=0 missing=2 split:paragraph#3 missing:paragraph#5 missing:paragraph#11 merged:paragraph#19
+arxiv:2608.10424 p9 order=1.0000 exact=3 merged=0 split=3 garbled=0 missing=0 split:paragraph#4 split:paragraph#5 split:paragraph#6
+arxiv:2608.16750 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22512 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p15 order=1.0000 exact=8 merged=0 split=0 garbled=2 missing=1 garbled:paragraph#3 garbled:paragraph#8 missing:paragraph#15
+pmc:PMC11128687 p10 order=0.6667 exact=5 merged=0 split=1 garbled=0 missing=0 split:footnote#8
+arxiv:2608.00815 p15 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9154064 p2 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12219 p28 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09557 p32 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17204 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032508 p12 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p19 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p19 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134385 p7 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679995 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00815 p4 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6850466 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16630 p4 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040999 p6 order=0.7000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6850454 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04599 p5 order=1.0000 exact=4 merged=0 split=1 garbled=1 missing=1 missing:paragraph#5 garbled:paragraph#9 split:list_item#10
+arxiv:2608.16784 p11 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679990 p12 order=0.8667 exact=5 merged=1 split=0 garbled=0 missing=0 merged:heading#4
+arxiv:2608.16816 p14 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12182 p24 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p72 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p3 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23665 p11 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134386 p7 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.04368 p23 order=1.0000 exact=23 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00815 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p42 order=1.0000 exact=5 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#3
+arxiv:2608.11370 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04332 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p17 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:heading#5
+arxiv:2608.10428 p14 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=1 missing:paragraph#2 merged:heading#3
+arxiv:2608.11262 p5 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16926 p7 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041019 p2 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+pmc:PMC10767999 p4 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p51 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16927 p14 order=0.7000 exact=5 merged=0 split=0 garbled=0 missing=3 missing:caption#1 missing:caption#3 missing:caption#5
+pmc:PMC10768001 p9 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.24888 p2 order=0.9091 exact=9 merged=1 split=1 garbled=0 missing=0 split:paragraph#8 merged:heading#10
+arxiv:2608.28088 p6 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=2 missing:paragraph#20 missing:paragraph#29
+arxiv:2608.22667 p18 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:reference#0
+pmc:PMC12040999 p8 order=0.6667 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06926 p6 order=1.0000 exact=21 merged=1 split=0 garbled=0 missing=0 merged:paragraph#19
+pmc:PMC7825683 p22 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:heading#8
+arxiv:2608.11284 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#2
+arxiv:2608.25827 p31 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17297 p8 order=1.0000 exact=16 merged=5 split=1 garbled=0 missing=0 merged:heading#4 split:paragraph#5 merged:heading#7 merged:heading#14 merged:heading#16 merged:heading#21
+pmc:PMC12041008 p11 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.08004 p6 order=1.0000 exact=7 merged=0 split=1 garbled=1 missing=1 split:paragraph#3 garbled:paragraph#5 missing:paragraph#11
+arxiv:2608.20857 p39 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=1 missing:paragraph#16
+pmc:PMC10768001 p7 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:caption#3
+pmc:PMC11128687 p13 order=0.9643 exact=7 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.28916 p4 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00985 p5 order=0.8791 exact=12 merged=1 split=0 garbled=1 missing=0 merged:heading#11 garbled:paragraph#15
+arxiv:2608.17668 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p20 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p49 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825674 p20 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11936 p33 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861403 p16 order=1.0000 exact=4 merged=0 split=2 garbled=1 missing=0 split:heading#3 split:paragraph#5 garbled:paragraph#6
+arxiv:2608.04358 p39 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p18 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24606 p25 order=1.0000 exact=8 merged=1 split=1 garbled=0 missing=0 split:paragraph#6 merged:paragraph#9
+pmc:PMC10861403 p8 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22534 p4 order=1.0000 exact=10 merged=2 split=0 garbled=0 missing=0 merged:paragraph#10 merged:paragraph#11
+arxiv:2608.28752 p15 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.24493 p2 order=0.9048 exact=6 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#3 missing:footnote#7
+arxiv:2608.24606 p33 order=1.0000 exact=6 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#7 garbled:paragraph#13
+arxiv:2608.13323 p13 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.12072 p3 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09576 p13 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=1 missing:paragraph#7
+arxiv:2608.17168 p16 order=0.9231 exact=12 merged=1 split=0 garbled=0 missing=0 merged:paragraph#12
+arxiv:2608.14814 p31 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09187 p3 order=1.0000 exact=14 merged=0 split=2 garbled=0 missing=0 split:heading#3 split:heading#7
+arxiv:2608.30803 p7 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:paragraph#13
+arxiv:2608.12149 p10 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p5 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032487 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17620 p24 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16927 p11 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=2 missing:caption#1 missing:caption#3
+arxiv:2608.22616 p27 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p22 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.00983 p2 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=2 split:paragraph#6 missing:paragraph#10 missing:paragraph#13
+arxiv:2608.11936 p36 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6633193 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20507 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p19 order=1.0000 exact=8 merged=0 split=3 garbled=0 missing=0 split:paragraph#6 split:paragraph#10 split:paragraph#11
+arxiv:2608.28121 p7 order=1.0000 exact=7 merged=0 split=0 garbled=3 missing=0 garbled:paragraph#2 garbled:paragraph#4 garbled:paragraph#6
+arxiv:2608.11936 p16 order=1.0000 exact=4 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#4 missing:paragraph#8
+arxiv:2608.22462 p88 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16757 p6 order=0.9231 exact=12 merged=1 split=0 garbled=0 missing=0 merged:paragraph#17
+arxiv:2608.04332 p12 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28374 p15 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p33 order=1.0000 exact=5 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#0 missing:paragraph#4
+arxiv:2608.04368 p26 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22446 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768001 p2 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p34 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p32 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p18 order=1.0000 exact=8 merged=0 split=1 garbled=1 missing=0 garbled:paragraph#2 split:paragraph#4
+arxiv:2608.16926 p12 order=0.7333 exact=6 merged=0 split=0 garbled=0 missing=2 missing:caption#3 missing:caption#5
+arxiv:2608.30569 p16 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30763 p20 order=1.0000 exact=9 merged=2 split=0 garbled=1 missing=0 garbled:paragraph#4 merged:paragraph#15 merged:paragraph#16
+arxiv:2608.25981 p19 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10422 p16 order=1.0000 exact=12 merged=0 split=1 garbled=1 missing=0 split:paragraph#12 garbled:paragraph#13
+pmc:PMC9032493 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p12 order=1.0000 exact=11 merged=0 split=3 garbled=0 missing=0 split:heading#1 split:heading#3 split:heading#7
+arxiv:2608.23680 p10 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p8 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.14814 p19 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p27 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p11 order=1.0000 exact=6 merged=1 split=1 garbled=0 missing=0 merged:heading#4 split:heading#7
+arxiv:2608.30190 p17 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032504 p8 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9154062 p6 order=0.6667 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p6 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.30084 p26 order=1.0000 exact=1 merged=0 split=2 garbled=0 missing=0 split:list_item#2 split:list_item#3
+arxiv:2608.28752 p18 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p59 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8494577 p5 order=0.6667 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22673 p6 order=1.0000 exact=3 merged=2 split=0 garbled=1 missing=1 garbled:paragraph#2 merged:paragraph#3 merged:paragraph#4 missing:paragraph#7
+arxiv:2608.16919 p3 order=0.8077 exact=10 merged=1 split=0 garbled=2 missing=0 merged:heading#9 garbled:paragraph#11 garbled:heading#12
+arxiv:2608.11945 p12 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p5 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30084 p13 order=1.0000 exact=1 merged=1 split=2 garbled=0 missing=0 split:list_item#2 merged:heading#3 split:list_item#5
+pmc:PMC10861400 p16 order=1.0000 exact=11 merged=0 split=2 garbled=0 missing=0 split:paragraph#9 split:paragraph#12
+arxiv:2608.24606 p39 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.24474 p24 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=2 missing:paragraph#4 missing:paragraph#5
+pmc:PMC9032493 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11947101 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09519 p17 order=1.0000 exact=4 merged=0 split=2 garbled=0 missing=0 split:heading#2 split:heading#4
+arxiv:2608.16672 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p20 order=1.0000 exact=14 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.20490 p10 order=1.0000 exact=10 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.04285 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07930 p4 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28012 p6 order=1.0000 exact=21 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16816 p13 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p14 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00815 p11 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p21 order=1.0000 exact=5 merged=1 split=0 garbled=0 missing=0 merged:heading#4
+arxiv:2608.17823 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13348 p5 order=1.0000 exact=12 merged=1 split=0 garbled=0 missing=0 merged:paragraph#3
+arxiv:2608.09254 p4 order=1.0000 exact=9 merged=0 split=3 garbled=0 missing=1 missing:caption#3 split:paragraph#4 split:paragraph#5 split:paragraph#14
+arxiv:2608.17317 p9 order=1.0000 exact=5 merged=0 split=2 garbled=1 missing=0 garbled:paragraph#7 split:paragraph#11 split:paragraph#13
+arxiv:2608.14814 p7 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+pmc:PMC9032487 p3 order=0.8667 exact=5 merged=1 split=0 garbled=0 missing=0 merged:footnote#8
+arxiv:2608.14814 p47 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032513 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24954 p2 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p15 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12002 p27 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p12 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20786 p4 order=1.0000 exact=13 merged=1 split=0 garbled=0 missing=0 merged:heading#7
+pmc:PMC9032511 p7 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12149 p19 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p27 order=1.0000 exact=5 merged=1 split=1 garbled=0 missing=0 merged:heading#5 split:paragraph#6
+arxiv:2608.12115 p16 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:paragraph#6
+pmc:PMC10575705 p5 order=1.0000 exact=1 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.28440 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p29 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10463 p8 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=2 missing:paragraph#8 missing:paragraph#11
+arxiv:2608.23654 p47 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p33 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28256 p5 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p16 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p11 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17663 p37 order=1.0000 exact=25 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17620 p8 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8675809 p5 order=- exact=0 merged=0 split=1 garbled=0 missing=1 missing:caption#3 split:caption#5
+arxiv:2608.25881 p5 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30190 p18 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p13 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#3 missing:paragraph#7
+arxiv:2608.16926 p10 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11354 p9 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8675829 p9 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22676 p7 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12031 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p18 order=1.0000 exact=13 merged=1 split=1 garbled=0 missing=0 merged:heading#13 split:paragraph#14
+arxiv:2608.04368 p24 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12002 p15 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17304 p7 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28916 p2 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p28 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23680 p23 order=1.0000 exact=8 merged=0 split=1 garbled=1 missing=1 missing:heading#0 garbled:paragraph#1 split:paragraph#17
+arxiv:2608.16636 p10 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=2 missing:paragraph#9 missing:paragraph#18
+arxiv:2608.28048 p26 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10463 p11 order=1.0000 exact=18 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p21 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p20 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p13 order=1.0000 exact=12 merged=0 split=0 garbled=1 missing=0 garbled:heading#11
+arxiv:2608.27993 p8 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p10 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17620 p13 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28971 p11 order=1.0000 exact=8 merged=3 split=0 garbled=0 missing=1 missing:paragraph#0 merged:paragraph#8 merged:paragraph#9 merged:paragraph#10
+arxiv:2608.09576 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20490 p3 order=0.9451 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28916 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p4 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767987 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27762 p12 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23731 p13 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12012 p9 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.07962 p5 order=1.0000 exact=13 merged=0 split=1 garbled=1 missing=0 garbled:paragraph#3 split:heading#5
+arxiv:2608.07930 p9 order=1.0000 exact=6 merged=1 split=0 garbled=0 missing=0 merged:paragraph#13
+arxiv:2608.30569 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040991 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28988 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768000 p5 order=0.8333 exact=0 merged=1 split=1 garbled=2 missing=0 split:caption#3 garbled:paragraph#4 merged:paragraph#5 garbled:paragraph#6
+arxiv:2608.23654 p89 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=1 missing:paragraph#0
+arxiv:2608.17531 p34 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24474 p28 order=1.0000 exact=8 merged=0 split=0 garbled=3 missing=1 missing:paragraph#5 garbled:paragraph#8 garbled:paragraph#11 garbled:reference#14
+arxiv:2608.22561 p17 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24606 p19 order=1.0000 exact=5 merged=0 split=2 garbled=0 missing=0 split:paragraph#4 split:paragraph#6
+arxiv:2608.30106 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07944 p6 order=1.0000 exact=9 merged=2 split=0 garbled=0 missing=0 merged:paragraph#5 merged:paragraph#6
+pmc:PMC7825652 p12 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13323 p2 order=1.0000 exact=3 merged=0 split=2 garbled=0 missing=0 split:paragraph#0 split:paragraph#7
+arxiv:2608.25981 p37 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:heading#3
+arxiv:2608.12116 p14 order=1.0000 exact=3 merged=0 split=0 garbled=1 missing=2 missing:paragraph#2 garbled:paragraph#5 missing:paragraph#7
+arxiv:2608.24493 p11 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=0 split:paragraph#2 split:paragraph#9
+arxiv:2608.23654 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p50 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=1 missing:heading#0
+arxiv:2608.27843 p11 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p15 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17663 p7 order=1.0000 exact=6 merged=1 split=0 garbled=0 missing=0 merged:heading#5
+pmc:PMC10575722 p12 order=1.0000 exact=11 merged=7 split=0 garbled=0 missing=0 merged:heading#3 merged:heading#5 merged:heading#7 merged:heading#9 merged:heading#11 merged:heading#14 merged:heading#16
+pmc:PMC7250234 p3 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22667 p17 order=1.0000 exact=25 merged=0 split=3 garbled=0 missing=0 split:reference#15 split:reference#16 split:reference#28
+arxiv:2608.28207 p5 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p24 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.04651 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9154088 p12 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p21 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134406 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p13 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.09576 p4 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09448 p11 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p13 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p27 order=1.0000 exact=10 merged=1 split=0 garbled=1 missing=1 garbled:paragraph#2 merged:paragraph#9 missing:paragraph#21
+arxiv:2608.24474 p30 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28880 p3 order=1.0000 exact=14 merged=2 split=2 garbled=0 missing=0 merged:paragraph#15 split:paragraph#17 split:paragraph#18 merged:paragraph#19
+arxiv:2608.20988 p13 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#9
+pmc:PMC12040992 p10 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.30763 p9 order=1.0000 exact=2 merged=0 split=2 garbled=0 missing=0 split:list_item#0 split:list_item#1
+arxiv:2608.30569 p8 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00978 p10 order=1.0000 exact=8 merged=0 split=0 garbled=4 missing=1 garbled:paragraph#2 garbled:paragraph#4 garbled:list_item#5 missing:paragraph#11 garbled:paragraph#13
+arxiv:2608.09492 p3 order=1.0000 exact=24 merged=1 split=0 garbled=1 missing=0 merged:heading#14 garbled:paragraph#33
+arxiv:2608.16630 p8 order=1.0000 exact=14 merged=1 split=3 garbled=0 missing=0 split:heading#8 split:heading#10 merged:heading#12 split:heading#16
+arxiv:2608.17823 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p3 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.13348 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=1 missing:paragraph#7
+arxiv:2608.04256 p2 order=1.0000 exact=14 merged=0 split=1 garbled=0 missing=0 split:paragraph#23
+pmc:PMC12034823 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16784 p3 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040992 p6 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24557 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679992 p4 order=0.6667 exact=1 merged=1 split=0 garbled=1 missing=0 merged:paragraph#6 garbled:paragraph#7
+arxiv:2608.22462 p75 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17890 p11 order=1.0000 exact=7 merged=1 split=0 garbled=2 missing=1 merged:heading#2 missing:paragraph#5 garbled:paragraph#7 garbled:paragraph#16
+arxiv:2608.22462 p83 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825665 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p3 order=1.0000 exact=3 merged=0 split=2 garbled=0 missing=0 split:paragraph#3 split:paragraph#6
+arxiv:2608.09448 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09230 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17317 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30206 p8 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24581 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27993 p3 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=1 missing:paragraph#3 split:paragraph#7
+arxiv:2608.16926 p2 order=0.9942 exact=17 merged=1 split=0 garbled=1 missing=0 merged:heading#23 garbled:paragraph#24
+pmc:PMC12034823 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p2 order=1.0000 exact=11 merged=0 split=2 garbled=0 missing=0 split:paragraph#11 split:paragraph#12
+arxiv:2608.24493 p3 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p20 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17620 p14 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29042 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30423 p3 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:heading#4
+arxiv:2608.22462 p23 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=1 missing:paragraph#0 split:paragraph#5
+arxiv:2608.25981 p15 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p28 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30094 p6 order=1.0000 exact=14 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#10
+arxiv:2608.10428 p6 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:caption#2
+pmc:PMC9154088 p3 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28121 p10 order=1.0000 exact=10 merged=1 split=0 garbled=0 missing=0 merged:paragraph#6
+pmc:PMC10861403 p14 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09576 p21 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23680 p5 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=1 missing:paragraph#3
+arxiv:2608.22462 p68 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30140 p5 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+arxiv:2608.14866 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28752 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p12 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p22 order=1.0000 exact=19 merged=4 split=0 garbled=0 missing=0 merged:list_item#13 merged:list_item#15 merged:list_item#21 merged:list_item#23
+pmc:PMC12040986 p8 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825682 p12 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040986 p2 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p5 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30763 p3 order=1.0000 exact=1 merged=0 split=4 garbled=0 missing=0 split:paragraph#0 split:paragraph#2 split:paragraph#4 split:paragraph#8
+arxiv:2608.25827 p22 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28443 p27 order=1.0000 exact=15 merged=1 split=0 garbled=0 missing=0 merged:paragraph#14
+arxiv:2608.25827 p37 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p9 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p15 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12219 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30763 p4 order=1.0000 exact=7 merged=0 split=2 garbled=0 missing=0 split:paragraph#3 split:paragraph#7
+arxiv:2608.20507 p9 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p34 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16926 p14 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p13 order=1.0000 exact=2 merged=2 split=0 garbled=0 missing=0 merged:paragraph#7 merged:paragraph#8
+arxiv:2608.07962 p2 order=0.9905 exact=13 merged=0 split=1 garbled=1 missing=0 garbled:paragraph#13 split:heading#15
+arxiv:2608.10476 p28 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04599 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p6 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9154088 p14 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p14 order=1.0000 exact=4 merged=1 split=0 garbled=0 missing=0 merged:paragraph#4
+arxiv:2608.07944 p4 order=1.0000 exact=17 merged=3 split=1 garbled=0 missing=0 split:paragraph#2 merged:paragraph#20 merged:paragraph#21 merged:paragraph#22
+arxiv:2608.04644 p21 order=1.0000 exact=21 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034828 p7 order=1.0000 exact=1 merged=0 split=1 garbled=0 missing=0 split:caption#1
+arxiv:2608.20490 p9 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30140 p13 order=1.0000 exact=7 merged=0 split=2 garbled=0 missing=0 split:heading#7 split:paragraph#9
+arxiv:2608.04599 p11 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17175 p9 order=0.9942 exact=14 merged=4 split=0 garbled=1 missing=0 merged:heading#3 merged:heading#7 merged:heading#12 merged:heading#18 garbled:paragraph#19
+arxiv:2608.12182 p20 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13329 p2 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:heading#6
+arxiv:2608.30106 p18 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p20 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p19 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.25827 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00866 p1 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p29 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8244454 p8 order=0.6000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16630 p9 order=1.0000 exact=17 merged=2 split=1 garbled=0 missing=1 split:heading#1 merged:heading#8 missing:paragraph#9 merged:heading#20
+arxiv:2608.20446 p11 order=1.0000 exact=10 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.20519 p13 order=0.8667 exact=5 merged=0 split=0 garbled=1 missing=0 garbled:heading#4
+arxiv:2608.09460 p28 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17699 p25 order=- exact=0 merged=0 split=1 garbled=0 missing=1 missing:caption#2 split:caption#4
+arxiv:2608.24626 p4 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032487 p9 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p15 order=1.0000 exact=4 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#5
+arxiv:2608.12156 p6 order=1.0000 exact=14 merged=2 split=0 garbled=0 missing=1 missing:paragraph#6 merged:heading#9 merged:heading#19
+pmc:PMC6850466 p9 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17931 p6 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p2 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:heading#7
+arxiv:2608.09576 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6633207 p7 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6633206 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575721 p9 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28207 p8 order=0.8056 exact=4 merged=1 split=2 garbled=2 missing=0 garbled:paragraph#0 split:paragraph#1 split:paragraph#2 merged:heading#7 garbled:paragraph#8
+arxiv:2608.13329 p5 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p16 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:caption#3
+pmc:PMC8675827 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04660 p4 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22446 p10 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p7 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861403 p6 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p70 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30423 p5 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:heading#5
+arxiv:2608.17168 p15 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p6 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=1 missing:paragraph#3
+arxiv:2608.17531 p44 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10428 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7250234 p4 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12160 p42 order=1.0000 exact=2 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#2
+arxiv:2608.23654 p97 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575722 p2 order=1.0000 exact=6 merged=2 split=0 garbled=0 missing=0 merged:heading#4 merged:heading#8
+arxiv:2608.17904 p14 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=1 missing:paragraph#5 split:paragraph#8
+pmc:PMC7825674 p17 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06956 p6 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p20 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13415 p1 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+arxiv:2608.06893 p7 order=1.0000 exact=8 merged=0 split=0 garbled=2 missing=3 missing:paragraph#2 garbled:paragraph#3 missing:paragraph#4 garbled:paragraph#9 missing:paragraph#13
+pmc:PMC7825674 p24 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06956 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07958 p2 order=1.0000 exact=13 merged=1 split=0 garbled=0 missing=0 merged:heading#11
+arxiv:2608.24944 p5 order=1.0000 exact=17 merged=0 split=1 garbled=0 missing=0 split:paragraph#18
+arxiv:2608.30569 p9 order=1.0000 exact=10 merged=2 split=0 garbled=0 missing=0 merged:paragraph#12 merged:paragraph#13
+pmc:PMC12509919 p9 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p18 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13337 p9 order=1.0000 exact=8 merged=0 split=2 garbled=0 missing=0 split:paragraph#3 split:paragraph#8
+pmc:PMC10575721 p6 order=1.0000 exact=8 merged=3 split=1 garbled=0 missing=1 missing:caption#3 split:heading#4 merged:heading#6 merged:heading#11 merged:heading#14
+arxiv:2608.16926 p15 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p3 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=1 missing:paragraph#4
+arxiv:2608.28374 p4 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04644 p16 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032496 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07944 p9 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24989 p8 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p42 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25959 p2 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p71 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p16 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09576 p12 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p46 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11945 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17620 p9 order=1.0000 exact=5 merged=1 split=0 garbled=0 missing=0 merged:heading#2
+arxiv:2608.25959 p11 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=1 missing:paragraph#3
+arxiv:2608.14866 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=1 missing:paragraph#6
+pmc:PMC10768003 p4 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13405 p4 order=1.0000 exact=10 merged=1 split=0 garbled=0 missing=0 merged:paragraph#7
+arxiv:2608.13337 p10 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28930 p2 order=1.0000 exact=19 merged=1 split=1 garbled=0 missing=0 split:list_item#0 merged:heading#14
+arxiv:2608.11936 p26 order=1.0000 exact=5 merged=0 split=0 garbled=2 missing=1 garbled:paragraph#0 missing:paragraph#1 garbled:paragraph#16
+arxiv:2608.25827 p34 order=1.0000 exact=5 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#5 garbled:paragraph#7
+arxiv:2608.11936 p2 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:list_item#7
+pmc:PMC9032513 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p1 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=1 missing:paragraph#1
+arxiv:2608.23665 p2 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:paragraph#0
+arxiv:2608.16750 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032502 p13 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12115 p5 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p12 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20857 p42 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p10 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:paragraph#16
+arxiv:2608.17531 p38 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p8 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:caption#3
+pmc:PMC9032513 p2 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767975 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034823 p8 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16926 p11 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=2 missing:caption#3 missing:caption#5
+arxiv:2608.00815 p13 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12160 p29 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17317 p26 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:heading#9
+arxiv:2608.04651 p8 order=1.0000 exact=9 merged=1 split=0 garbled=0 missing=0 merged:paragraph#8
+arxiv:2608.27993 p7 order=1.0000 exact=8 merged=2 split=0 garbled=0 missing=0 merged:paragraph#10 merged:paragraph#11
+arxiv:2608.12182 p25 order=1.0000 exact=18 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p67 order=1.0000 exact=5 merged=2 split=0 garbled=0 missing=0 merged:paragraph#2 merged:paragraph#3
+pmc:PMC8494584 p4 order=1.0000 exact=6 merged=4 split=0 garbled=0 missing=0 merged:heading#2 merged:heading#5 merged:heading#7 merged:heading#9
+pmc:PMC7825666 p3 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22534 p3 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27762 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28140 p8 order=1.0000 exact=31 merged=2 split=0 garbled=0 missing=0 merged:paragraph#2 merged:paragraph#3
+arxiv:2608.30569 p12 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:caption#1
+arxiv:2608.22549 p9 order=1.0000 exact=3 merged=2 split=3 garbled=0 missing=0 split:paragraph#0 merged:paragraph#1 merged:paragraph#2 split:paragraph#3 split:paragraph#7
+arxiv:2608.27993 p10 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134385 p8 order=1.0000 exact=10 merged=1 split=0 garbled=0 missing=0 merged:heading#7
+arxiv:2608.16926 p16 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p18 order=0.9643 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#4
+arxiv:2608.10424 p2 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28207 p11 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p27 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p18 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p6 order=1.0000 exact=5 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#1 garbled:paragraph#5
+arxiv:2608.28390 p28 order=1.0000 exact=7 merged=2 split=0 garbled=2 missing=3 merged:heading#4 missing:paragraph#7 missing:paragraph#10 garbled:paragraph#11 missing:paragraph#16 merged:heading#17 garbled:paragraph#18
+arxiv:2608.28440 p30 order=0.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23665 p6 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17904 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28027 p3 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+arxiv:2608.04358 p24 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:paragraph#10
+arxiv:2608.16784 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07962 p12 order=0.9333 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16706 p6 order=1.0000 exact=6 merged=1 split=0 garbled=1 missing=3 garbled:paragraph#6 missing:paragraph#10 merged:heading#11 missing:paragraph#12 missing:paragraph#14
+arxiv:2608.17541 p4 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11945 p16 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09576 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06893 p26 order=1.0000 exact=8 merged=0 split=2 garbled=0 missing=1 split:paragraph#5 split:paragraph#12 missing:paragraph#16
+arxiv:2608.27843 p13 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p16 order=1.0000 exact=2 merged=1 split=1 garbled=1 missing=0 split:paragraph#4 merged:paragraph#5 garbled:paragraph#6
+arxiv:2608.25981 p24 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17914 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=1 missing:heading#2
+pmc:PMC7825670 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04332 p28 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p21 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20977 p15 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p20 order=1.0000 exact=9 merged=1 split=0 garbled=0 missing=0 merged:heading#8
+arxiv:2608.00815 p14 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p16 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12160 p30 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=1 missing:paragraph#5
+arxiv:2608.28207 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11370 p13 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28261 p12 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22549 p5 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.16750 p22 order=1.0000 exact=5 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#3 garbled:paragraph#5
+pmc:PMC10768001 p6 order=0.8929 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#9
+arxiv:2608.20519 p4 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13394 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20851 p8 order=1.0000 exact=10 merged=0 split=6 garbled=0 missing=0 split:paragraph#9 split:paragraph#10 split:paragraph#11 split:paragraph#13 split:paragraph#14 split:paragraph#15
+arxiv:2608.07944 p8 order=1.0000 exact=23 merged=0 split=1 garbled=0 missing=0 split:reference#16
+arxiv:2608.28343 p25 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p13 order=1.0000 exact=7 merged=2 split=0 garbled=1 missing=0 garbled:paragraph#1 merged:paragraph#3 merged:paragraph#11
+arxiv:2608.16750 p38 order=0.8571 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:caption#12
+arxiv:2608.16730 p15 order=1.0000 exact=5 merged=2 split=0 garbled=0 missing=0 merged:paragraph#1 merged:paragraph#2
+arxiv:2608.13405 p10 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28311 p15 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30140 p3 order=0.9167 exact=6 merged=1 split=1 garbled=1 missing=0 split:paragraph#4 merged:heading#6 garbled:paragraph#7
+arxiv:2608.30847 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=2 missing:paragraph#12 missing:paragraph#14
+arxiv:2608.20446 p2 order=0.9091 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00866 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28207 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17317 p5 order=1.0000 exact=11 merged=1 split=0 garbled=0 missing=0 merged:paragraph#13
+pmc:PMC9154088 p4 order=1.0000 exact=14 merged=2 split=0 garbled=0 missing=0 merged:heading#9 merged:heading#12
+arxiv:2608.20490 p7 order=1.0000 exact=14 merged=0 split=2 garbled=0 missing=0 split:paragraph#5 split:paragraph#14
+pmc:PMC7250234 p5 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28256 p8 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30106 p16 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=0 split:heading#2 split:heading#6
+arxiv:2608.22534 p19 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:paragraph#7
+arxiv:2608.24989 p3 order=0.9524 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#8
+pmc:PMC10575720 p8 order=0.8000 exact=5 merged=1 split=0 garbled=0 missing=0 merged:heading#3
+arxiv:2608.27843 p14 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p23 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p18 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13348 p39 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=1 missing:reference#16
+pmc:PMC10767999 p2 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p19 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575722 p6 order=1.0000 exact=5 merged=2 split=0 garbled=0 missing=0 merged:heading#6 merged:paragraph#7
+arxiv:2608.22462 p71 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00985 p2 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p8 order=1.0000 exact=6 merged=1 split=0 garbled=0 missing=0 merged:heading#2
+arxiv:2608.30423 p1 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+arxiv:2608.24626 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17699 p19 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032487 p5 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07930 p6 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p13 order=1.0000 exact=4 merged=1 split=0 garbled=0 missing=0 merged:paragraph#2
+arxiv:2608.09557 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041002 p4 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28027 p6 order=1.0000 exact=4 merged=0 split=5 garbled=0 missing=0 split:paragraph#1 split:paragraph#2 split:paragraph#3 split:paragraph#4 split:paragraph#6
+arxiv:2608.25981 p36 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p21 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p6 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p12 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p26 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04599 p10 order=1.0000 exact=30 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11240 p22 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04332 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767998 p3 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04330 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28440 p26 order=1.0000 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:caption#2
+pmc:PMC8494586 p4 order=1.0000 exact=18 merged=1 split=0 garbled=0 missing=0 merged:heading#17
+arxiv:2608.14866 p16 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575717 p2 order=1.0000 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:heading#4
+arxiv:2608.16630 p3 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30140 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09519 p18 order=1.0000 exact=11 merged=1 split=0 garbled=0 missing=0 merged:heading#0
+pmc:PMC7825674 p12 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10476 p43 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22673 p8 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10476 p9 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13348 p3 order=1.0000 exact=8 merged=0 split=2 garbled=0 missing=0 split:paragraph#2 split:paragraph#8
+pmc:PMC8244454 p4 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+pmc:PMC7679995 p7 order=1.0000 exact=7 merged=1 split=0 garbled=0 missing=0 merged:heading#5
+arxiv:2608.10424 p16 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16919 p4 order=1.0000 exact=15 merged=1 split=0 garbled=0 missing=2 missing:paragraph#10 missing:paragraph#12 merged:heading#16
+arxiv:2608.17454 p4 order=1.0000 exact=8 merged=0 split=3 garbled=0 missing=1 split:caption#3 split:caption#10 missing:caption#12 split:caption#15
+arxiv:2608.09451 p2 order=0.9714 exact=13 merged=0 split=1 garbled=1 missing=0 split:paragraph#2 garbled:paragraph#4
+arxiv:2608.30094 p4 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.28140 p7 order=0.9000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034823 p9 order=1.0000 exact=10 merged=1 split=0 garbled=0 missing=0 merged:heading#4
+arxiv:2608.04332 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p13 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p5 order=1.0000 exact=14 merged=0 split=3 garbled=0 missing=0 split:heading#1 split:heading#3 split:heading#13
+arxiv:2608.16862 p11 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16636 p3 order=1.0000 exact=6 merged=0 split=1 garbled=1 missing=1 garbled:paragraph#1 missing:paragraph#2 split:paragraph#9
+arxiv:2608.09460 p16 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=1 missing:paragraph#2
+pmc:PMC10767975 p9 order=1.0000 exact=9 merged=1 split=2 garbled=0 missing=0 split:paragraph#5 split:paragraph#6 merged:heading#12
+arxiv:2608.30763 p18 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p8 order=1.0000 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#3
+arxiv:2608.14866 p9 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p32 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10476 p35 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=1 missing:paragraph#2 garbled:paragraph#11
+arxiv:2608.09460 p25 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p15 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.04264 p7 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:heading#1
+pmc:PMC8639369 p2 order=1.0000 exact=15 merged=4 split=0 garbled=0 missing=0 merged:heading#6 merged:heading#11 merged:heading#14 merged:heading#17
+arxiv:2608.04358 p54 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13415 p15 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:list_item#3
+arxiv:2608.23654 p81 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28261 p14 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p22 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p51 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=1 missing:heading#0
+arxiv:2608.00815 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861416 p5 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#9
+arxiv:2608.09576 p14 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28261 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09437 p17 order=1.0000 exact=11 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#6
+arxiv:2608.23654 p5 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:list_item#2
+arxiv:2608.17190 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p36 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.22561 p9 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24581 p13 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13329 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768001 p8 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.20786 p3 order=1.0000 exact=17 merged=1 split=1 garbled=0 missing=0 merged:paragraph#1 split:paragraph#2
+arxiv:2608.28048 p9 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17255 p4 order=1.0000 exact=24 merged=0 split=1 garbled=0 missing=0 split:paragraph#24
+pmc:PMC12041008 p15 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.14814 p44 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=1 missing:heading#0
+arxiv:2608.24606 p34 order=1.0000 exact=6 merged=0 split=1 garbled=1 missing=0 split:paragraph#4 garbled:paragraph#6
+pmc:PMC10189815 p3 order=0.8590 exact=13 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767999 p10 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:caption#5
+arxiv:2608.00815 p6 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00978 p17 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=3 missing:paragraph#1 split:paragraph#6 missing:paragraph#8 missing:paragraph#12
+arxiv:2608.13398 p9 order=1.0000 exact=7 merged=1 split=0 garbled=0 missing=0 merged:heading#7
+pmc:PMC8244454 p5 order=1.0000 exact=6 merged=0 split=3 garbled=0 missing=0 split:paragraph#8 split:paragraph#9 split:paragraph#11
+arxiv:2608.23723 p16 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767992 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04330 p6 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679995 p8 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040991 p4 order=0.7333 exact=5 merged=1 split=0 garbled=0 missing=0 merged:caption#8
+arxiv:2608.09492 p2 order=0.9341 exact=13 merged=1 split=0 garbled=0 missing=0 merged:heading#11
+arxiv:2608.25981 p35 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:heading#1
+arxiv:2608.28752 p14 order=1.0000 exact=5 merged=2 split=0 garbled=0 missing=0 merged:paragraph#8 merged:paragraph#9
+arxiv:2608.24626 p35 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10428 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28752 p17 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28971 p15 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679990 p18 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04384 p4 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p5 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861403 p17 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22448 p13 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p18 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p19 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17904 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032512 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134386 p8 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:caption#3
+pmc:PMC10768000 p2 order=1.0000 exact=25 merged=0 split=3 garbled=0 missing=0 split:list_item#10 split:list_item#11 split:list_item#13
+arxiv:2608.11262 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p43 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25881 p17 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p27 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28443 p31 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12149 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20988 p5 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12149 p5 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:heading#3
+arxiv:2608.24626 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28988 p7 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25035 p8 order=1.0000 exact=11 merged=0 split=0 garbled=1 missing=0 garbled:caption#9
+arxiv:2608.24500 p12 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p14 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#4
+arxiv:2608.09576 p20 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032493 p3 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034823 p4 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20448 p4 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24888 p3 order=0.9567 exact=21 merged=1 split=0 garbled=0 missing=1 missing:paragraph#10 merged:heading#20
+pmc:PMC11128712 p3 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034828 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20857 p4 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11263 p3 order=1.0000 exact=9 merged=0 split=3 garbled=0 missing=0 split:paragraph#8 split:paragraph#9 split:paragraph#10
+pmc:PMC8494586 p2 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p20 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825674 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20456 p16 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p4 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.22462 p48 order=1.0000 exact=10 merged=0 split=2 garbled=0 missing=0 split:list_item#4 split:list_item#6
+arxiv:2608.17871 p17 order=1.0000 exact=7 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#2 garbled:paragraph#13
+arxiv:2608.22667 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28311 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04384 p5 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p14 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#3
+arxiv:2608.28207 p2 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28916 p7 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p21 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12160 p22 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p14 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27993 p16 order=1.0000 exact=36 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134386 p10 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.04330 p9 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p20 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p43 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09492 p1 order=1.0000 exact=7 merged=0 split=2 garbled=0 missing=0 split:title#0 split:paragraph#5
+arxiv:2608.13398 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12160 p26 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:paragraph#6
+arxiv:2608.14814 p18 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6850482 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p40 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12115 p11 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#2
+arxiv:2608.04660 p10 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04332 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17699 p13 order=1.0000 exact=14 merged=0 split=1 garbled=0 missing=0 split:paragraph#16
+arxiv:2608.23764 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11258 p9 order=1.0000 exact=29 merged=0 split=1 garbled=0 missing=0 split:list_item#1
+arxiv:2608.28088 p14 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:reference#4
+arxiv:2608.17620 p2 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p23 order=1.0000 exact=8 merged=0 split=6 garbled=0 missing=0 split:paragraph#6 split:paragraph#7 split:paragraph#8 split:paragraph#9 split:paragraph#10 split:paragraph#11
+pmc:PMC10861414 p11 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p12 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p13 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04285 p8 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=0 split:paragraph#8 split:paragraph#10
+arxiv:2608.07962 p10 order=1.0000 exact=4 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.22667 p15 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p28 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22673 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24557 p9 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p7 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12064 p9 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p36 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p10 order=1.0000 exact=10 merged=0 split=2 garbled=0 missing=0 split:list_item#4 split:list_item#8
+arxiv:2608.22676 p4 order=1.0000 exact=4 merged=2 split=0 garbled=0 missing=2 merged:heading#5 missing:paragraph#6 merged:heading#8 missing:paragraph#9
+arxiv:2608.06874 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00815 p9 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20456 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767999 p7 order=1.0000 exact=2 merged=0 split=2 garbled=0 missing=0 split:caption#3 split:caption#5
+arxiv:2608.13388 p13 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30190 p7 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p8 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25035 p6 order=0.9848 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p14 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:paragraph#14
+arxiv:2608.13329 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04332 p31 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#11
+pmc:PMC10861403 p3 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+pmc:PMC9032493 p4 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p19 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p9 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p21 order=1.0000 exact=2 merged=0 split=6 garbled=0 missing=0 split:paragraph#1 split:paragraph#2 split:paragraph#3 split:paragraph#4 split:paragraph#7 split:paragraph#8
+arxiv:2608.16636 p15 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=2 missing:paragraph#15 missing:paragraph#17
+arxiv:2608.07996 p14 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=1 missing:paragraph#15
+arxiv:2608.04677 p2 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13405 p9 order=1.0000 exact=13 merged=0 split=1 garbled=2 missing=0 garbled:paragraph#4 garbled:paragraph#9 split:paragraph#10
+arxiv:2608.27762 p3 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:list_item#2
+arxiv:2608.00978 p2 order=0.9583 exact=14 merged=2 split=0 garbled=0 missing=0 merged:heading#8 merged:heading#15
+arxiv:2608.24557 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11945 p11 order=1.0000 exact=2 merged=0 split=0 garbled=1 missing=2 missing:paragraph#0 garbled:paragraph#2 missing:paragraph#4
+arxiv:2608.17818 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30190 p15 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=1 merged:paragraph#2 missing:paragraph#14
+arxiv:2608.11240 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17317 p25 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09557 p13 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=1 split:list_item#4 missing:paragraph#5
+pmc:PMC12040986 p3 order=0.9111 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22448 p6 order=1.0000 exact=7 merged=3 split=0 garbled=1 missing=1 merged:paragraph#4 missing:paragraph#8 garbled:paragraph#9 merged:paragraph#15 merged:paragraph#16
+arxiv:2608.28988 p18 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:heading#5
+arxiv:2608.11370 p6 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04285 p6 order=1.0000 exact=6 merged=0 split=1 garbled=1 missing=0 garbled:paragraph#9 split:paragraph#10
+arxiv:2608.12160 p21 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p43 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=1 missing:heading#0
+arxiv:2608.16730 p14 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17627 p3 order=0.9167 exact=6 merged=1 split=0 garbled=2 missing=1 garbled:caption#8 merged:heading#9 garbled:paragraph#10 missing:paragraph#12
+arxiv:2608.17549 p2 order=1.0000 exact=13 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#10
+arxiv:2608.20977 p22 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p7 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16919 p6 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07944 p5 order=1.0000 exact=7 merged=5 split=0 garbled=0 missing=0 merged:paragraph#0 merged:paragraph#1 merged:paragraph#2 merged:paragraph#10 merged:paragraph#11
+arxiv:2608.13348 p8 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#1
+arxiv:2608.22616 p3 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p40 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p41 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679995 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23680 p15 order=1.0000 exact=5 merged=1 split=0 garbled=0 missing=0 merged:paragraph#7
+arxiv:2608.16730 p16 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00978 p21 order=1.0000 exact=3 merged=0 split=1 garbled=1 missing=2 garbled:list_item#0 missing:paragraph#1 split:paragraph#8 missing:paragraph#10
+arxiv:2608.24944 p4 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p26 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13388 p6 order=0.9670 exact=9 merged=5 split=0 garbled=0 missing=0 merged:paragraph#4 merged:paragraph#5 merged:paragraph#7 merged:paragraph#10 merged:paragraph#11
+arxiv:2608.28374 p22 order=1.0000 exact=12 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#8
+arxiv:2608.14814 p23 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22549 p10 order=1.0000 exact=2 merged=0 split=3 garbled=0 missing=0 split:paragraph#1 split:paragraph#2 split:paragraph#5
+pmc:PMC7825672 p4 order=1.0000 exact=10 merged=0 split=1 garbled=0 missing=0 split:paragraph#12
+arxiv:2608.10451 p19 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+pmc:PMC12040991 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767997 p7 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20988 p15 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032513 p6 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04349 p4 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=2 missing:paragraph#2 missing:paragraph#18
+arxiv:2608.07910 p6 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134386 p2 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p30 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p22 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12012 p4 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+arxiv:2608.30847 p10 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p4 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p23 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p4 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09557 p3 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8494577 p4 order=0.6667 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20786 p8 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7250222 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06956 p3 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032511 p6 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8675839 p5 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=1 missing:caption#3
+arxiv:2608.13337 p8 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768003 p6 order=0.9697 exact=11 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#5
+arxiv:2608.00815 p3 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28971 p3 order=1.0000 exact=10 merged=0 split=1 garbled=0 missing=0 split:paragraph#9
+pmc:PMC7825686 p9 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032512 p8 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679990 p17 order=1.0000 exact=6 merged=1 split=0 garbled=0 missing=0 merged:heading#9
+arxiv:2608.16730 p27 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28121 p20 order=1.0000 exact=27 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22667 p16 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p11 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#0 missing:paragraph#10
+arxiv:2608.27993 p17 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10451 p8 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p11 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12219 p9 order=1.0000 exact=9 merged=1 split=0 garbled=0 missing=0 merged:heading#7
+arxiv:2608.07958 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07996 p22 order=1.0000 exact=31 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p16 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861416 p6 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p3 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30106 p2 order=1.0000 exact=9 merged=1 split=1 garbled=0 missing=0 split:heading#2 merged:heading#12
+arxiv:2608.28311 p16 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p32 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28027 p4 order=1.0000 exact=9 merged=0 split=3 garbled=0 missing=0 split:paragraph#10 split:paragraph#11 split:paragraph#12
+arxiv:2608.20519 p21 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24557 p21 order=1.0000 exact=13 merged=0 split=7 garbled=0 missing=0 split:reference#4 split:reference#7 split:reference#9 split:reference#11 split:reference#12 split:reference#16 split:reference#17
+arxiv:2608.20507 p13 order=1.0000 exact=12 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#22
+arxiv:2608.24581 p11 order=1.0000 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#5
+pmc:PMC9154062 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p7 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#4
+arxiv:2608.04330 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07958 p3 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10463 p2 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#6
+arxiv:2608.27843 p21 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20977 p39 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p25 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25881 p7 order=1.0000 exact=9 merged=1 split=1 garbled=0 missing=0 split:heading#4 merged:heading#9
+arxiv:2608.12012 p2 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032511 p9 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p29 order=0.7000 exact=5 merged=0 split=0 garbled=0 missing=3 missing:caption#1 missing:caption#3 missing:caption#5
+arxiv:2608.24500 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16862 p15 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10428 p10 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+pmc:PMC9154062 p4 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p13 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p16 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16816 p19 order=1.0000 exact=1 merged=0 split=1 garbled=1 missing=0 split:heading#2 garbled:caption#5
+arxiv:2608.20490 p8 order=1.0000 exact=12 merged=4 split=2 garbled=0 missing=0 merged:paragraph#1 split:paragraph#3 merged:paragraph#4 split:paragraph#7 merged:paragraph#10 merged:paragraph#15
+arxiv:2608.27728 p13 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04332 p17 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p33 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8494573 p4 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13415 p2 order=1.0000 exact=4 merged=0 split=2 garbled=0 missing=0 split:paragraph#5 split:paragraph#6
+arxiv:2608.25981 p27 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24581 p20 order=1.0000 exact=21 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p23 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p27 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28256 p1 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+arxiv:2608.12115 p12 order=1.0000 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#5
+pmc:PMC7679990 p13 order=1.0000 exact=5 merged=1 split=0 garbled=0 missing=0 merged:heading#5
+arxiv:2608.04651 p18 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12182 p22 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=1 missing:paragraph#2
+arxiv:2608.22462 p41 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p35 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p6 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134386 p4 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20490 p5 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13397 p2 order=1.0000 exact=9 merged=1 split=1 garbled=0 missing=0 split:paragraph#1 merged:heading#13
+arxiv:2608.11284 p6 order=1.0000 exact=30 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p24 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p26 order=1.0000 exact=8 merged=3 split=1 garbled=0 missing=0 split:paragraph#4 merged:paragraph#6 merged:paragraph#8 merged:paragraph#9
+arxiv:2608.24474 p22 order=1.0000 exact=5 merged=0 split=2 garbled=0 missing=0 split:paragraph#7 split:paragraph#10
+arxiv:2608.22561 p24 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8494586 p6 order=1.0000 exact=22 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p11 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p9 order=0.8095 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p18 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24888 p4 order=0.9779 exact=15 merged=1 split=0 garbled=1 missing=0 garbled:paragraph#2 merged:heading#5
+arxiv:2608.12072 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13397 p15 order=1.0000 exact=8 merged=1 split=1 garbled=0 missing=0 merged:paragraph#2 split:paragraph#8
+arxiv:2608.23731 p2 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767997 p8 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00978 p20 order=1.0000 exact=5 merged=0 split=0 garbled=5 missing=2 garbled:list_item#5 missing:list_item#6 missing:paragraph#7 garbled:paragraph#8 garbled:paragraph#9 garbled:list_item#10 garbled:list_item#11
+arxiv:2608.13398 p22 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p7 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#9
+pmc:PMC9154088 p13 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p21 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00815 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825666 p2 order=0.9636 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.16730 p22 order=1.0000 exact=13 merged=2 split=0 garbled=0 missing=0 merged:heading#9 merged:heading#11
+arxiv:2608.10476 p20 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17904 p9 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16927 p6 order=1.0000 exact=14 merged=1 split=0 garbled=0 missing=0 merged:heading#13
+arxiv:2608.28256 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p28 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032502 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032487 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825690 p9 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23723 p15 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24581 p14 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p18 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07958 p5 order=1.0000 exact=17 merged=0 split=1 garbled=0 missing=1 split:paragraph#9 missing:paragraph#16
+arxiv:2608.14814 p53 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22673 p4 order=1.0000 exact=7 merged=1 split=1 garbled=0 missing=0 merged:paragraph#0 split:paragraph#4
+arxiv:2608.17531 p16 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#0
+arxiv:2608.04599 p8 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p30 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134406 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28971 p4 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=2 missing:paragraph#0 missing:paragraph#18
+arxiv:2608.14866 p17 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23680 p9 order=1.0000 exact=10 merged=1 split=0 garbled=0 missing=0 merged:heading#9
+arxiv:2608.24606 p11 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.11936 p20 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=1 missing:paragraph#19
+pmc:PMC7825670 p4 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20937 p2 order=1.0000 exact=18 merged=1 split=0 garbled=0 missing=0 merged:list_item#5
+arxiv:2608.12116 p6 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20974 p1 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:title#0
+pmc:PMC10861400 p29 order=1.0000 exact=19 merged=0 split=1 garbled=0 missing=0 split:paragraph#16
+arxiv:2608.23654 p70 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p14 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22634 p9 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p31 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p34 order=1.0000 exact=5 merged=1 split=0 garbled=1 missing=1 merged:paragraph#5 missing:paragraph#7 garbled:paragraph#11
+arxiv:2608.09460 p20 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#0
+arxiv:2608.22462 p61 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679990 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p17 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p25 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.04330 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=1 missing:paragraph#14
+arxiv:2608.14866 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=1 missing:paragraph#5
+arxiv:2608.28308 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p19 order=1.0000 exact=7 merged=0 split=2 garbled=0 missing=0 split:paragraph#6 split:paragraph#9
+pmc:PMC7825683 p14 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p12 order=1.0000 exact=8 merged=0 split=0 garbled=1 missing=1 missing:paragraph#3 garbled:list_item#4
+pmc:PMC12040992 p11 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24493 p6 order=1.0000 exact=9 merged=0 split=1 garbled=1 missing=0 split:paragraph#2 garbled:paragraph#4
+arxiv:2608.16730 p18 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12115 p25 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p17 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861403 p18 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.24536 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#4
+arxiv:2608.24626 p14 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28374 p9 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p20 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p17 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p4 order=1.0000 exact=16 merged=0 split=3 garbled=0 missing=1 split:paragraph#3 split:list_item#23 split:paragraph#25 missing:footnote#26
+arxiv:2608.17531 p8 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29058 p4 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04660 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04349 p2 order=0.9780 exact=13 merged=0 split=0 garbled=1 missing=0 garbled:list_item#4
+arxiv:2608.24626 p5 order=1.0000 exact=2 merged=4 split=1 garbled=0 missing=0 split:paragraph#4 merged:paragraph#5 merged:paragraph#6 merged:paragraph#7 merged:paragraph#8
+arxiv:2608.17531 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p3 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09531 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825682 p11 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032512 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p15 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=2 missing:paragraph#4 missing:paragraph#6
+arxiv:2608.23665 p7 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10476 p30 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=1 missing:paragraph#26
+pmc:PMC12040999 p7 order=0.8571 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30084 p9 order=1.0000 exact=7 merged=2 split=0 garbled=0 missing=0 merged:heading#7 merged:heading#9
+arxiv:2608.28088 p3 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=2 missing:paragraph#19 missing:paragraph#27
+arxiv:2608.11284 p7 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22448 p3 order=1.0000 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#2
+arxiv:2608.17531 p25 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p11 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032511 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10422 p5 order=1.0000 exact=9 merged=1 split=0 garbled=1 missing=0 garbled:paragraph#10 merged:paragraph#11
+arxiv:2608.20519 p10 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p19 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p10 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p67 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28988 p19 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#10
+arxiv:2608.28443 p30 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=1 missing:paragraph#3
+arxiv:2608.17699 p15 order=1.0000 exact=0 merged=0 split=5 garbled=0 missing=0 split:list_item#1 split:list_item#2 split:list_item#3 split:list_item#4 split:list_item#5
+pmc:PMC12134386 p12 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:caption#10
+arxiv:2608.30140 p7 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17890 p28 order=1.0000 exact=9 merged=0 split=0 garbled=2 missing=2 garbled:paragraph#2 missing:paragraph#7 missing:paragraph#17 garbled:paragraph#21
+arxiv:2608.20940 p1 order=1.0000 exact=10 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+pmc:PMC12509919 p5 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p38 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p11 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28443 p2 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p13 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=2 missing:paragraph#0 missing:paragraph#11
+arxiv:2608.20490 p6 order=1.0000 exact=8 merged=2 split=2 garbled=0 missing=0 split:paragraph#4 merged:paragraph#10 merged:paragraph#11 split:paragraph#12
+arxiv:2608.04368 p13 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30847 p15 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8675829 p2 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09531 p8 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p16 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:paragraph#14
+arxiv:2608.23665 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20851 p7 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.17904 p6 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11240 p4 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768000 p4 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:caption#8
+arxiv:2608.20446 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p52 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13329 p6 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032511 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p21 order=1.0000 exact=4 merged=1 split=0 garbled=0 missing=0 merged:heading#4
+arxiv:2608.16750 p39 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p9 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p11 order=1.0000 exact=6 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#3 missing:paragraph#5
+arxiv:2608.17823 p11 order=0.9722 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p25 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p17 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861400 p10 order=1.0000 exact=14 merged=0 split=1 garbled=0 missing=0 split:paragraph#15
+arxiv:2608.30084 p24 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30094 p3 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=1 missing:title#0
+arxiv:2608.04358 p38 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10189829 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p2 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16926 p5 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825672 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p29 order=0.9455 exact=10 merged=1 split=0 garbled=0 missing=0 merged:heading#11
+arxiv:2608.13415 p9 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24474 p15 order=1.0000 exact=9 merged=1 split=1 garbled=1 missing=0 merged:paragraph#9 split:paragraph#20 garbled:paragraph#22
+arxiv:2608.04285 p7 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:paragraph#10
+arxiv:2608.06874 p15 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:list_item#7
+pmc:PMC9032511 p3 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032504 p6 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=1 missing:footnote#8
+pmc:PMC7825670 p7 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p44 order=1.0000 exact=2 merged=0 split=2 garbled=0 missing=0 split:paragraph#4 split:paragraph#6
+arxiv:2608.17531 p20 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p16 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p6 order=1.0000 exact=10 merged=0 split=2 garbled=0 missing=0 split:paragraph#6 split:paragraph#7
+pmc:PMC10768003 p8 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p26 order=1.0000 exact=9 merged=3 split=0 garbled=1 missing=0 merged:paragraph#2 merged:paragraph#3 merged:paragraph#4 garbled:paragraph#8
+arxiv:2608.22561 p21 order=1.0000 exact=8 merged=0 split=2 garbled=0 missing=0 split:paragraph#6 split:paragraph#13
+arxiv:2608.16638 p3 order=0.9451 exact=13 merged=1 split=0 garbled=0 missing=0 merged:paragraph#10
+arxiv:2608.09124 p9 order=1.0000 exact=16 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#15
+arxiv:2608.04332 p8 order=0.8214 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.25827 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11370 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13329 p10 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767997 p3 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.17531 p14 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22667 p5 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30084 p19 order=1.0000 exact=9 merged=2 split=0 garbled=0 missing=0 merged:heading#3 merged:heading#9
+pmc:PMC9154062 p3 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=1 missing:paragraph#5
+arxiv:2608.17190 p13 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30084 p27 order=1.0000 exact=3 merged=0 split=2 garbled=0 missing=0 split:list_item#5 split:list_item#6
+arxiv:2608.17699 p2 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=1 missing:paragraph#6 split:paragraph#17
+arxiv:2608.13348 p40 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p20 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24500 p13 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29042 p17 order=1.0000 exact=4 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#0
+pmc:PMC12034828 p2 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24500 p14 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768000 p7 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13277 p6 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p23 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04677 p5 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040992 p3 order=0.9333 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p59 order=1.0000 exact=5 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+arxiv:2608.24626 p6 order=0.9722 exact=4 merged=4 split=1 garbled=0 missing=0 merged:paragraph#1 split:paragraph#5 merged:paragraph#6 merged:paragraph#9 merged:paragraph#10
+arxiv:2608.22462 p2 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20857 p31 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07930 p12 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=1 missing:paragraph#4
+arxiv:2608.12156 p9 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:heading#4
+arxiv:2608.23665 p3 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12222 p12 order=1.0000 exact=31 merged=2 split=0 garbled=0 missing=0 merged:paragraph#32 merged:paragraph#33
+pmc:PMC10861400 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:footnote#10
+pmc:PMC9154062 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p8 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p24 order=1.0000 exact=12 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#2 garbled:paragraph#14
+arxiv:2608.07910 p8 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p17 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20940 p5 order=1.0000 exact=6 merged=1 split=4 garbled=0 missing=0 split:paragraph#0 split:paragraph#1 split:paragraph#2 split:paragraph#3 merged:heading#9
+arxiv:2608.12116 p29 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24624 p9 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575720 p7 order=0.8571 exact=6 merged=2 split=0 garbled=0 missing=0 merged:heading#5 merged:heading#10
+arxiv:2608.25827 p7 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825672 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032512 p4 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679986 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p11 order=0.8571 exact=6 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#7
+pmc:PMC7825682 p6 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10424 p38 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04285 p4 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p14 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27857 p11 order=1.0000 exact=21 merged=0 split=0 garbled=0 missing=1 missing:paragraph#22
+arxiv:2608.29086 p53 order=1.0000 exact=9 merged=2 split=0 garbled=0 missing=0 merged:list_item#2 merged:paragraph#3
+arxiv:2608.13337 p2 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767992 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28121 p14 order=1.0000 exact=8 merged=0 split=0 garbled=3 missing=0 garbled:paragraph#5 garbled:paragraph#13 garbled:paragraph#15
+arxiv:2608.09254 p6 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00978 p4 order=1.0000 exact=20 merged=2 split=0 garbled=0 missing=0 merged:paragraph#28 merged:paragraph#29
+arxiv:2608.20446 p13 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16919 p2 order=1.0000 exact=14 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#16
+arxiv:2608.24493 p7 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=1 split:paragraph#3 split:paragraph#6 missing:paragraph#9
+arxiv:2608.23654 p6 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09158 p3 order=1.0000 exact=14 merged=0 split=1 garbled=0 missing=1 split:paragraph#0 missing:paragraph#20
+arxiv:2608.23731 p12 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28207 p6 order=0.9917 exact=15 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.30084 p14 order=1.0000 exact=1 merged=0 split=2 garbled=0 missing=0 split:list_item#2 split:list_item#3
+arxiv:2608.17904 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13286 p18 order=1.0000 exact=22 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23665 p9 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22449 p4 order=1.0000 exact=18 merged=1 split=0 garbled=0 missing=0 merged:heading#22
+arxiv:2608.09519 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p17 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p13 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22549 p16 order=1.0000 exact=18 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24536 p15 order=1.0000 exact=3 merged=0 split=1 garbled=1 missing=2 split:paragraph#0 missing:paragraph#6 missing:paragraph#8 garbled:paragraph#14
+pmc:PMC7250232 p3 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12160 p4 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#0
+arxiv:2608.27993 p4 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p30 order=1.0000 exact=10 merged=3 split=0 garbled=1 missing=0 merged:heading#2 garbled:paragraph#3 merged:heading#11 merged:heading#14
+arxiv:2608.29042 p27 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p18 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20977 p18 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p24 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p10 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20940 p3 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p8 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13329 p1 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+arxiv:2608.16927 p10 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p8 order=1.0000 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#13
+arxiv:2608.17663 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16730 p8 order=1.0000 exact=10 merged=1 split=2 garbled=0 missing=0 merged:heading#7 split:paragraph#13 split:paragraph#14
+arxiv:2608.09519 p4 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p3 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00985 p6 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p2 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30190 p4 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=1 missing:paragraph#6
+arxiv:2608.30084 p20 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09519 p1 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=1 missing:paragraph#1
+arxiv:2608.13426 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p12 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7250232 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12182 p27 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825686 p2 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29086 p54 order=1.0000 exact=7 merged=1 split=0 garbled=0 missing=0 merged:paragraph#3
+arxiv:2608.28774 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17175 p8 order=1.0000 exact=18 merged=2 split=0 garbled=0 missing=0 merged:heading#4 merged:heading#13
+arxiv:2608.12116 p41 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10189815 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10428 p9 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12012 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p18 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p22 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p48 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13415 p8 order=1.0000 exact=4 merged=0 split=2 garbled=0 missing=0 split:paragraph#3 split:paragraph#4
+arxiv:2608.17531 p35 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30106 p4 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28261 p9 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29042 p28 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20988 p14 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24581 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p19 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p12 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032508 p13 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7250223 p4 order=1.0000 exact=2 merged=0 split=2 garbled=0 missing=0 split:paragraph#1 split:paragraph#2
+arxiv:2608.09187 p6 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:heading#2
+arxiv:2608.16816 p12 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p2 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20977 p35 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13426 p7 order=1.0000 exact=10 merged=3 split=1 garbled=0 missing=0 split:heading#5 merged:heading#7 merged:paragraph#14 merged:paragraph#15
+arxiv:2608.11370 p9 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p55 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09230 p7 order=1.0000 exact=10 merged=2 split=4 garbled=0 missing=0 merged:heading#0 split:heading#2 merged:heading#4 split:heading#7 split:heading#10 split:heading#12
+pmc:PMC9032481 p18 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23723 p19 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17663 p34 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.13426 p24 order=1.0000 exact=8 merged=0 split=1 garbled=1 missing=1 split:heading#1 missing:paragraph#3 garbled:paragraph#5
+arxiv:2608.13398 p17 order=1.0000 exact=5 merged=0 split=1 garbled=1 missing=0 split:paragraph#6 garbled:paragraph#8
+pmc:PMC10767998 p6 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24493 p13 order=1.0000 exact=7 merged=0 split=5 garbled=0 missing=0 split:reference#4 split:reference#6 split:reference#7 split:reference#10 split:reference#11
+arxiv:2608.20977 p2 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.25981 p18 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20857 p3 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=0 split:list_item#1
+arxiv:2608.28027 p5 order=1.0000 exact=3 merged=0 split=4 garbled=0 missing=0 split:paragraph#2 split:paragraph#3 split:paragraph#7 split:paragraph#8
+pmc:PMC9032511 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10424 p5 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p30 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040986 p9 order=0.9333 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p39 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679995 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p26 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767975 p4 order=1.0000 exact=9 merged=1 split=0 garbled=0 missing=0 merged:heading#10
+pmc:PMC9032504 p3 order=0.9722 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#12
+arxiv:2608.04358 p62 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28207 p4 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p74 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00815 p10 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8494584 p16 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09576 p15 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134406 p6 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:caption#1
+pmc:PMC12041002 p6 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p10 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p15 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12115 p17 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=0 split:paragraph#0 split:paragraph#5
+arxiv:2608.20974 p13 order=0.9615 exact=12 merged=1 split=0 garbled=0 missing=0 merged:heading#16
+pmc:PMC12034823 p6 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13348 p38 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825674 p16 order=1.0000 exact=11 merged=2 split=0 garbled=0 missing=0 merged:list_item#6 merged:list_item#7
+pmc:PMC12134385 p10 order=1.0000 exact=4 merged=1 split=0 garbled=0 missing=0 merged:heading#5
+arxiv:2608.09124 p13 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28251 p6 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27857 p6 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p19 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p16 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11936 p35 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p16 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p16 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10424 p17 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575721 p10 order=1.0000 exact=13 merged=4 split=0 garbled=0 missing=0 merged:heading#4 merged:heading#8 merged:heading#15 merged:heading#18
+arxiv:2608.13415 p7 order=1.0000 exact=4 merged=0 split=3 garbled=0 missing=0 split:paragraph#4 split:paragraph#6 split:paragraph#7
+arxiv:2608.11262 p7 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=1 missing:paragraph#0
+arxiv:2608.30106 p13 order=1.0000 exact=11 merged=0 split=2 garbled=0 missing=1 missing:paragraph#1 split:heading#2 split:paragraph#9
+arxiv:2608.30149 p11 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24474 p23 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=1 missing:paragraph#16 garbled:paragraph#18
+pmc:PMC10768003 p2 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p23 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p8 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9154064 p6 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p19 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=1 missing:paragraph#2
+pmc:PMC7679992 p3 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:heading#6
+arxiv:2608.28048 p16 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20446 p6 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12115 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p24 order=1.0000 exact=1 merged=0 split=3 garbled=0 missing=0 split:paragraph#1 split:paragraph#2 split:paragraph#3
+arxiv:2608.22549 p3 order=1.0000 exact=6 merged=1 split=2 garbled=0 missing=0 split:paragraph#5 split:paragraph#6 merged:paragraph#8
+arxiv:2608.20446 p8 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825683 p15 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p19 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24500 p4 order=0.9890 exact=12 merged=0 split=1 garbled=1 missing=3 missing:list_item#1 missing:list_item#2 garbled:list_item#4 missing:list_item#5 split:list_item#17
+arxiv:2608.27843 p17 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22667 p11 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575721 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24989 p14 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+arxiv:2608.17531 p26 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p32 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+arxiv:2608.28048 p33 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09437 p14 order=1.0000 exact=15 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.12026 p4 order=1.0000 exact=10 merged=3 split=0 garbled=2 missing=0 merged:heading#8 garbled:paragraph#9 garbled:paragraph#11 merged:paragraph#13 merged:list_item#15
+arxiv:2608.17890 p2 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#6
+arxiv:2608.22462 p62 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032490 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034823 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12172 p5 order=0.9394 exact=11 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#13
+arxiv:2608.13348 p17 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6850473 p18 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13323 p15 order=1.0000 exact=4 merged=0 split=2 garbled=0 missing=1 split:paragraph#0 split:paragraph#2 missing:paragraph#4
+arxiv:2608.17823 p33 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p14 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25981 p13 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134406 p5 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:caption#1
+arxiv:2608.27843 p12 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p20 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20507 p14 order=1.0000 exact=10 merged=2 split=0 garbled=0 missing=1 merged:paragraph#6 merged:paragraph#7 missing:paragraph#15
+arxiv:2608.20974 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#6
+arxiv:2608.09448 p8 order=1.0000 exact=11 merged=1 split=1 garbled=0 missing=0 split:paragraph#7 merged:heading#14
+arxiv:2608.04368 p20 order=1.0000 exact=18 merged=0 split=2 garbled=0 missing=0 split:list_item#18 split:list_item#19
+arxiv:2608.07958 p4 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p3 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p9 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24557 p6 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23680 p12 order=0.8611 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#12
+pmc:PMC8244454 p3 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.22673 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30807 p3 order=1.0000 exact=9 merged=0 split=3 garbled=0 missing=0 split:paragraph#1 split:paragraph#2 split:paragraph#4
+pmc:PMC6850473 p20 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p11 order=1.0000 exact=0 merged=0 split=2 garbled=0 missing=0 split:caption#3 split:caption#5
+arxiv:2608.27728 p2 order=1.0000 exact=11 merged=1 split=0 garbled=1 missing=0 merged:heading#4 garbled:paragraph#13
+arxiv:2608.22462 p34 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:list_item#4
+arxiv:2608.17168 p7 order=0.9333 exact=14 merged=1 split=1 garbled=0 missing=0 split:heading#12 merged:heading#14
+arxiv:2608.17317 p24 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p27 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:list_item#4
+arxiv:2608.12115 p20 order=1.0000 exact=12 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#5 missing:paragraph#15
+arxiv:2608.17818 p5 order=1.0000 exact=8 merged=0 split=1 garbled=1 missing=0 garbled:caption#0 split:paragraph#9
+arxiv:2608.30569 p7 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041017 p8 order=1.0000 exact=19 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767975 p8 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12040991 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p39 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25827 p32 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#7
+arxiv:2608.13398 p2 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p22 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p3 order=1.0000 exact=4 merged=1 split=1 garbled=0 missing=0 split:paragraph#6 merged:paragraph#7
+arxiv:2608.17823 p6 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:list_item#2
+arxiv:2608.17168 p18 order=1.0000 exact=17 merged=0 split=3 garbled=0 missing=0 split:paragraph#2 split:paragraph#3 split:paragraph#6
+arxiv:2608.25981 p41 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p15 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p23 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861416 p7 order=1.0000 exact=3 merged=2 split=0 garbled=0 missing=0 merged:paragraph#8 merged:paragraph#9
+arxiv:2608.20940 p4 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:heading#8
+arxiv:2608.07958 p11 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041008 p17 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p14 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+pmc:PMC7679995 p2 order=1.0000 exact=7 merged=2 split=0 garbled=0 missing=0 merged:heading#10 merged:heading#12
+arxiv:2608.09576 p22 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768001 p5 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.28048 p24 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6633207 p4 order=1.0000 exact=1 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#7 garbled:paragraph#8
+arxiv:2608.04384 p3 order=1.0000 exact=18 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p20 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7250223 p3 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+pmc:PMC7825686 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30149 p6 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28390 p16 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=3 missing:paragraph#4 missing:paragraph#9 garbled:paragraph#11 missing:paragraph#12
+pmc:PMC10861400 p15 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.14866 p21 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28041 p10 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p36 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+arxiv:2608.24581 p19 order=1.0000 exact=36 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p22 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=0 split:paragraph#1 split:paragraph#2
+arxiv:2608.13329 p7 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p78 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28072 p4 order=1.0000 exact=15 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#16
+arxiv:2608.24536 p22 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p7 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22673 p7 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p3 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p43 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12031 p4 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#9
+arxiv:2608.12172 p6 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14866 p24 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17699 p5 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04651 p14 order=0.9444 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575721 p8 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p6 order=0.9636 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#11
+arxiv:2608.28988 p2 order=1.0000 exact=9 merged=2 split=0 garbled=0 missing=0 merged:paragraph#2 merged:paragraph#3
+arxiv:2608.22462 p81 order=1.0000 exact=3 merged=0 split=3 garbled=0 missing=0 split:paragraph#3 split:paragraph#4 split:paragraph#5
+pmc:PMC10861403 p19 order=1.0000 exact=5 merged=0 split=2 garbled=0 missing=0 split:paragraph#4 split:paragraph#9
+arxiv:2608.14814 p8 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p4 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12002 p4 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12149 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:caption#2
+pmc:PMC12040986 p6 order=0.8611 exact=8 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#10
+arxiv:2608.17531 p23 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p54 order=- exact=1 merged=0 split=0 garbled=0 missing=1 missing:heading#0
+arxiv:2608.07930 p14 order=1.0000 exact=2 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#3
+arxiv:2608.16730 p31 order=1.0000 exact=8 merged=0 split=4 garbled=0 missing=0 split:paragraph#2 split:paragraph#3 split:paragraph#6 split:paragraph#8
+arxiv:2608.13405 p12 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767987 p6 order=1.0000 exact=4 merged=1 split=0 garbled=0 missing=0 merged:heading#7
+arxiv:2608.12160 p10 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.27843 p28 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28343 p15 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.28440 p23 order=1.0000 exact=1 merged=0 split=1 garbled=0 missing=0 split:paragraph#3
+arxiv:2608.17190 p10 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00978 p11 order=1.0000 exact=10 merged=0 split=1 garbled=3 missing=1 split:paragraph#8 missing:paragraph#10 garbled:list_item#12 garbled:paragraph#17 garbled:paragraph#19
+arxiv:2608.24626 p11 order=1.0000 exact=5 merged=2 split=0 garbled=0 missing=0 merged:paragraph#9 merged:paragraph#10
+pmc:PMC9032511 p4 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041002 p5 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28088 p2 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04368 p25 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28440 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16926 p13 order=1.0000 exact=3 merged=1 split=0 garbled=0 missing=2 merged:caption#1 missing:caption#4 missing:caption#6
+arxiv:2608.20977 p37 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861403 p20 order=1.0000 exact=3 merged=1 split=1 garbled=0 missing=0 split:paragraph#4 merged:heading#5
+arxiv:2608.16914 p19 order=1.0000 exact=20 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23723 p18 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28308 p6 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:paragraph#0
+arxiv:2608.17317 p7 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#2
+pmc:PMC7250232 p5 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8494584 p2 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28261 p10 order=1.0000 exact=3 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#3
+arxiv:2608.20974 p11 order=1.0000 exact=21 merged=2 split=0 garbled=0 missing=0 merged:heading#20 merged:heading#22
+arxiv:2608.16927 p15 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09437 p5 order=1.0000 exact=10 merged=0 split=1 garbled=0 missing=0 split:paragraph#10
+pmc:PMC6850466 p6 order=0.8611 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09448 p5 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28443 p26 order=1.0000 exact=10 merged=0 split=2 garbled=1 missing=0 split:list_item#0 split:paragraph#3 garbled:paragraph#6
+arxiv:2608.06956 p4 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=1 missing:paragraph#5
+arxiv:2608.12160 p31 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00866 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825652 p2 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p17 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#10
+arxiv:2608.14814 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12041002 p2 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12002 p28 order=1.0000 exact=14 merged=0 split=3 garbled=0 missing=0 split:paragraph#4 split:paragraph#6 split:paragraph#10
+pmc:PMC7825682 p4 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:list_item#3
+pmc:PMC8494584 p3 order=1.0000 exact=13 merged=3 split=0 garbled=0 missing=0 merged:heading#6 merged:heading#13 merged:heading#18
+arxiv:2608.09460 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10767998 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p32 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13388 p10 order=1.0000 exact=12 merged=0 split=1 garbled=0 missing=0 split:paragraph#16
+arxiv:2608.30140 p11 order=1.0000 exact=2 merged=0 split=2 garbled=0 missing=0 split:paragraph#4 split:paragraph#5
+arxiv:2608.10428 p13 order=1.0000 exact=4 merged=0 split=0 garbled=1 missing=1 garbled:paragraph#4 missing:paragraph#6
+arxiv:2608.12222 p2 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.17890 p26 order=1.0000 exact=9 merged=0 split=2 garbled=1 missing=0 garbled:paragraph#4 split:paragraph#8 split:paragraph#9
+arxiv:2608.23654 p84 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p30 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24989 p15 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09230 p4 order=0.8462 exact=13 merged=0 split=0 garbled=1 missing=0 garbled:heading#9
+arxiv:2608.17531 p29 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p19 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:list_item#5
+arxiv:2608.20988 p6 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p14 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22449 p2 order=1.0000 exact=11 merged=0 split=1 garbled=0 missing=0 split:paragraph#1
+arxiv:2608.20446 p7 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23764 p4 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29086 p24 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24493 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:paragraph#0
+arxiv:2608.09124 p2 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p11 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=1 missing:paragraph#6
+arxiv:2608.09230 p6 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12134406 p4 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:caption#4
+arxiv:2608.12115 p8 order=1.0000 exact=10 merged=1 split=1 garbled=0 missing=0 merged:heading#0 split:paragraph#8
+arxiv:2608.30569 p13 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.10428 p7 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28311 p10 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7679990 p15 order=1.0000 exact=5 merged=1 split=0 garbled=0 missing=0 merged:heading#8
+arxiv:2608.13415 p16 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22623 p8 order=1.0000 exact=25 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17168 p13 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00824 p2 order=1.0000 exact=8 merged=0 split=1 garbled=0 missing=0 split:paragraph#2
+arxiv:2608.20490 p4 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13337 p3 order=1.0000 exact=2 merged=0 split=3 garbled=0 missing=0 split:paragraph#0 split:paragraph#1 split:paragraph#2
+pmc:PMC10861400 p24 order=1.0000 exact=13 merged=0 split=1 garbled=0 missing=0 split:paragraph#6
+arxiv:2608.16784 p12 order=1.0000 exact=2 merged=0 split=1 garbled=0 missing=0 split:paragraph#4
+arxiv:2608.24581 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p8 order=1.0000 exact=8 merged=0 split=0 garbled=2 missing=0 garbled:paragraph#10 garbled:paragraph#11
+arxiv:2608.20977 p4 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04330 p4 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09576 p23 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p45 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20760 p12 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.29086 p38 order=1.0000 exact=9 merged=2 split=0 garbled=1 missing=0 merged:paragraph#2 merged:paragraph#3 garbled:paragraph#19
+pmc:PMC6850466 p7 order=1.0000 exact=9 merged=0 split=1 garbled=0 missing=0 split:paragraph#7
+arxiv:2608.09576 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17531 p18 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10768003 p7 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575722 p8 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28088 p5 order=1.0000 exact=16 merged=1 split=0 garbled=0 missing=0 merged:paragraph#24
+arxiv:2608.28256 p3 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23680 p20 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00985 p3 order=0.8242 exact=11 merged=0 split=1 garbled=2 missing=1 split:paragraph#4 missing:paragraph#6 garbled:paragraph#12 garbled:paragraph#16
+arxiv:2608.17620 p7 order=1.0000 exact=11 merged=2 split=0 garbled=0 missing=0 merged:heading#6 merged:heading#12
+pmc:PMC8244454 p2 order=1.0000 exact=6 merged=0 split=1 garbled=0 missing=0 split:paragraph#6
+arxiv:2608.10468 p4 order=1.0000 exact=10 merged=2 split=0 garbled=0 missing=1 missing:paragraph#2 merged:list_item#6 merged:heading#10
+arxiv:2608.28774 p12 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#11
+arxiv:2608.23654 p83 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12002 p10 order=0.9417 exact=14 merged=1 split=0 garbled=1 missing=0 merged:heading#0 garbled:paragraph#10
+pmc:PMC9032508 p11 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28916 p1 order=0.9111 exact=8 merged=0 split=2 garbled=0 missing=0 split:paragraph#1 split:abstract#3
+pmc:PMC7825674 p13 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28916 p8 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p14 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00866 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13415 p5 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12072 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=1 missing:list_item#2
+pmc:PMC7825667 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.00866 p14 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30569 p4 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30190 p20 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6633208 p3 order=- exact=1 merged=0 split=0 garbled=0 missing=1 missing:caption#4
+arxiv:2608.04660 p11 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28971 p16 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.30473 p16 order=1.0000 exact=4 merged=0 split=0 garbled=1 missing=4 missing:paragraph#0 missing:paragraph#4 garbled:paragraph#12 missing:paragraph#14 missing:paragraph#16
+arxiv:2608.14814 p14 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13429 p13 order=1.0000 exact=11 merged=5 split=0 garbled=0 missing=2 merged:heading#0 merged:heading#2 missing:paragraph#3 merged:heading#5 merged:heading#7 missing:paragraph#8 merged:heading#9
+arxiv:2608.28988 p3 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=1 missing:paragraph#7
+arxiv:2608.28041 p8 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16722 p7 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032487 p4 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17663 p8 order=1.0000 exact=9 merged=6 split=0 garbled=0 missing=0 merged:heading#6 merged:paragraph#10 merged:paragraph#11 merged:paragraph#12 merged:paragraph#13 merged:paragraph#14
+pmc:PMC10575722 p4 order=0.9556 exact=6 merged=3 split=0 garbled=1 missing=0 merged:heading#4 garbled:heading#6 merged:paragraph#7 merged:heading#10
+arxiv:2608.04384 p7 order=0.9238 exact=14 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#12
+arxiv:2608.30106 p7 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17620 p25 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13429 p11 order=0.8939 exact=10 merged=0 split=2 garbled=0 missing=0 split:paragraph#2 split:paragraph#4
+arxiv:2608.13405 p15 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.25035 p7 order=1.0000 exact=0 merged=0 split=1 garbled=3 missing=2 missing:caption#1 garbled:caption#3 missing:caption#5 garbled:paragraph#6 garbled:paragraph#7 split:paragraph#8
+arxiv:2608.12116 p43 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13337 p1 order=1.0000 exact=6 merged=3 split=1 garbled=0 missing=0 split:paragraph#1 merged:abstract#4 merged:abstract#5 merged:abstract#6
+pmc:PMC8675819 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p57 order=1.0000 exact=15 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17175 p10 order=0.9842 exact=15 merged=4 split=0 garbled=1 missing=0 merged:heading#5 merged:heading#9 garbled:paragraph#10 merged:heading#14 merged:heading#18
+arxiv:2608.14814 p55 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17208 p9 order=1.0000 exact=7 merged=2 split=0 garbled=0 missing=0 merged:paragraph#1 merged:paragraph#2
+arxiv:2608.17168 p20 order=1.0000 exact=11 merged=0 split=2 garbled=0 missing=0 split:paragraph#12 split:paragraph#13
+arxiv:2608.00815 p5 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p10 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p21 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=2 missing:heading#4 missing:paragraph#5
+arxiv:2608.24606 p4 order=0.9286 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#12
+arxiv:2608.12115 p26 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22446 p5 order=1.0000 exact=7 merged=0 split=1 garbled=0 missing=2 split:paragraph#3 missing:footnote#8 missing:footnote#9
+arxiv:2608.12149 p29 order=0.8929 exact=7 merged=1 split=0 garbled=0 missing=0 merged:heading#6
+arxiv:2608.24500 p11 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27993 p2 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#0
+arxiv:2608.08004 p3 order=1.0000 exact=12 merged=2 split=1 garbled=0 missing=0 merged:heading#3 merged:paragraph#6 split:paragraph#8
+arxiv:2608.28048 p17 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p5 order=0.7143 exact=3 merged=0 split=0 garbled=4 missing=0 garbled:paragraph#2 garbled:caption#4 garbled:paragraph#7 garbled:paragraph#9
+arxiv:2608.16730 p25 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17823 p32 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12115 p13 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7250222 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17305 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17255 p2 order=0.9451 exact=13 merged=1 split=0 garbled=0 missing=0 merged:heading#9
+arxiv:2608.13388 p19 order=1.0000 exact=15 merged=2 split=0 garbled=0 missing=0 merged:paragraph#4 merged:paragraph#5
+pmc:PMC9032481 p17 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC12034823 p3 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20519 p3 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13394 p8 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8244454 p9 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#8
+arxiv:2608.17190 p14 order=1.0000 exact=4 merged=0 split=2 garbled=0 missing=0 split:paragraph#7 split:paragraph#8
+pmc:PMC9032502 p12 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28150 p5 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p29 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128721 p2 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10575722 p9 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28752 p13 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20977 p36 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22446 p9 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032508 p10 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p17 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC6633207 p8 order=1.0000 exact=4 merged=0 split=1 garbled=0 missing=0 split:paragraph#5
+arxiv:2608.09124 p10 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p25 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12156 p15 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p12 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16750 p19 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20822 p12 order=1.0000 exact=25 merged=4 split=0 garbled=0 missing=0 merged:paragraph#1 merged:paragraph#2 merged:paragraph#3 merged:paragraph#6
+arxiv:2608.20954 p9 order=1.0000 exact=8 merged=1 split=2 garbled=1 missing=1 split:caption#0 garbled:paragraph#2 merged:paragraph#6 missing:paragraph#7 split:caption#8
+pmc:PMC6850454 p9 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23665 p5 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04358 p52 order=1.0000 exact=6 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28261 p8 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09519 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032504 p9 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12026 p2 order=1.0000 exact=9 merged=1 split=0 garbled=0 missing=1 merged:heading#10 missing:paragraph#13
+arxiv:2608.16862 p12 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22667 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861403 p4 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.04285 p2 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16914 p5 order=1.0000 exact=26 merged=1 split=0 garbled=1 missing=0 garbled:paragraph#13 merged:heading#21
+arxiv:2608.04332 p6 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09448 p7 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:paragraph#6
+arxiv:2608.09437 p16 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06874 p6 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13398 p7 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24626 p12 order=1.0000 exact=3 merged=3 split=0 garbled=0 missing=0 merged:paragraph#6 merged:paragraph#7 merged:paragraph#8
+pmc:PMC12041008 p12 order=1.0000 exact=3 merged=0 split=1 garbled=0 missing=0 split:caption#3
+arxiv:2608.22462 p6 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#1
+arxiv:2608.16730 p9 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16919 p5 order=1.0000 exact=16 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#5
+arxiv:2608.04358 p3 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28752 p12 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p31 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825674 p14 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.27843 p3 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.23654 p77 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.20857 p30 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09531 p7 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+pmc:PMC10861414 p10 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.14814 p29 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825670 p8 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09437 p10 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p10 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032504 p4 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.07944 p7 order=1.0000 exact=21 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.13323 p5 order=1.0000 exact=9 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#9
+arxiv:2608.17190 p11 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC7825670 p2 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.12116 p35 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+pmc:PMC11128687 p12 order=0.7857 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p7 order=1.0000 exact=14 merged=0 split=0 garbled=0 missing=0
+pmc:PMC9032504 p5 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.17190 p4 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09254 p8 order=1.0000 exact=17 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22534 p6 order=1.0000 exact=16 merged=1 split=0 garbled=0 missing=0 merged:paragraph#12
+arxiv:2608.27843 p19 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p20 order=1.0000 exact=10 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#8
+arxiv:2608.00824 p4 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16672 p13 order=1.0000 exact=6 merged=0 split=2 garbled=0 missing=0 split:paragraph#8 split:paragraph#11
+arxiv:2608.12219 p2 order=1.0000 exact=8 merged=1 split=0 garbled=0 missing=0 merged:paragraph#8
+pmc:PMC10575697 p6 order=1.0000 exact=2 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16816 p2 order=1.0000 exact=4 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28048 p7 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11262 p24 order=1.0000 exact=21 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.24500 p8 order=1.0000 exact=8 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.09460 p15 order=1.0000 exact=7 merged=0 split=0 garbled=1 missing=0 garbled:paragraph#3
+arxiv:2608.17317 p6 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=1 missing:paragraph#3
+arxiv:2608.09519 p3 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28880 p2 order=1.0000 exact=14 merged=1 split=1 garbled=0 missing=0 split:paragraph#5 merged:list_item#8
+arxiv:2608.22462 p69 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11284 p3 order=1.0000 exact=7 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.16722 p5 order=1.0000 exact=3 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.11936 p34 order=1.0000 exact=15 merged=0 split=2 garbled=0 missing=0 split:paragraph#4 split:paragraph#5
+arxiv:2608.20974 p4 order=1.0000 exact=16 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.06893 p28 order=1.0000 exact=12 merged=1 split=0 garbled=1 missing=0 merged:paragraph#1 garbled:paragraph#4
+arxiv:2608.12115 p6 order=1.0000 exact=10 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28443 p25 order=1.0000 exact=12 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22462 p9 order=1.0000 exact=11 merged=0 split=0 garbled=0 missing=0
+pmc:PMC8675843 p7 order=1.0000 exact=5 merged=0 split=1 garbled=0 missing=0 split:heading#5
+pmc:PMC7250223 p5 order=1.0000 exact=5 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.28443 p32 order=1.0000 exact=9 merged=0 split=0 garbled=0 missing=0
+arxiv:2608.22561 p13 order=1.0000 exact=13 merged=0 split=0 garbled=0 missing=0

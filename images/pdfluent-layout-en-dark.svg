@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="214" viewBox="0 0 760 214" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif" role="img"><title>PDFluent layout ground truth: blocks read exactly (%)</title><rect width="760" height="214" rx="8" fill="#191919"/>
+<text x="20.0" y="34.0" font-size="16" fill="#efefef" text-anchor="start" font-weight="600">PDFluent layout ground truth: blocks read exactly (%)</text>
+<text x="198.0" y="65.0" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">All blocks</text>
+<path d="M210 52h399.5a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-399.5z" fill="#338ced"/>
+<text x="620.5" y="65.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">91.7</text>
+<text x="198.0" y="89.0" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">Paragraphs</text>
+<path d="M210 76h399.5a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-399.5z" fill="#338ced"/>
+<text x="620.5" y="89.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">91.7</text>
+<text x="198.0" y="113.0" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">Headings</text>
+<path d="M210 100h389.8a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-389.8z" fill="#338ced"/>
+<text x="610.8" y="113.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">89.5</text>
+<text x="198.0" y="137.0" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">References</text>
+<path d="M210 124h427.6a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-427.6z" fill="#338ced"/>
+<text x="648.6" y="137.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">98.1</text>
+<text x="198.0" y="161.0" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">Captions</text>
+<path d="M210 148h399.9a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-399.9z" fill="#338ced"/>
+<text x="620.9" y="161.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">91.8</text>
+<text x="198.0" y="185.0" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">List items</text>
+<path d="M210 172h395.1a4 4 0 0 1 4 4v9a4 4 0 0 1 -4 4h-395.1z" fill="#338ced"/>
+<text x="616.1" y="185.0" font-size="13" fill="#efefef" text-anchor="start" font-weight="600">90.7</text>
+</svg>

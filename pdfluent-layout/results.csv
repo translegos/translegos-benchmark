@@ -1,0 +1,10 @@
+blocks_of,count,exact_percent,merged_percent,split_percent,garbled_percent,missing_percent
+all blocks,14077,91.7,2.2,3.2,1.4,1.4
+paragraph,9288,91.7,1.5,3.3,1.9,1.6
+heading,2072,89.5,7.6,2.1,0.3,0.4
+reference,1061,98.1,0.0,1.7,0.1,0.1
+caption,854,91.8,0.2,4.1,1.1,2.8
+list_item,721,90.7,1.7,5.7,1.2,0.7
+footnote,47,83.0,2.1,2.1,0.0,12.8
+abstract,21,81.0,14.3,4.8,0.0,0.0
+title,13,76.9,0.0,15.4,0.0,7.7

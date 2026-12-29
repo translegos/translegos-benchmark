@@ -1,0 +1,3 @@
+output,documents,overall,nid,nid_s,teds,teds_s,mhs,mhs_s
+with-headers-footers,200,0.907,0.932,0.934,0.916,0.924,0.841,0.891
+without-headers-footers,200,0.895,0.921,0.899,0.916,0.924,0.824,0.879
